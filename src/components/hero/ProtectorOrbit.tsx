@@ -9,10 +9,10 @@ interface OrbitIconData {
   category: string;
   color: string;
   glow: string;
-  svg: React.ReactNode;
+  iconSrc: string;
 }
 
-// Crisp SVGs replicating the exact tech logos in the user's screenshot with enlarged dimensions
+// Authentic official skill logos loaded directly from public vector assets
 const OUTER_ICONS: OrbitIconData[] = [
   {
     id: 'mongodb',
@@ -20,11 +20,7 @@ const OUTER_ICONS: OrbitIconData[] = [
     category: 'NoSQL Database',
     color: '#10AA50',
     glow: 'rgba(16, 170, 80, 0.65)',
-    svg: (
-      <svg viewBox="0 0 24 24" className="w-7 h-7 sm:w-8 sm:h-8 fill-current" style={{ color: '#10AA50' }}>
-        <path d="M12 1.5C11.5 2.8 8.8 8.1 8.8 12.3c0 3.3 2.1 6.2 3.2 7.7 1.1-1.5 3.2-4.4 3.2-7.7 0-4.2-2.7-9.5-3.2-10.8zm0 18.2c-.2 0-.4 1.8-.4 2.8h.8c0-1-.2-2.8-.4-2.8z" />
-      </svg>
-    ),
+    iconSrc: '/icons/skills/mongodb.svg',
   },
   {
     id: 'express',
@@ -32,22 +28,15 @@ const OUTER_ICONS: OrbitIconData[] = [
     category: 'Backend Framework',
     color: '#ffffff',
     glow: 'rgba(255, 255, 255, 0.45)',
-    svg: (
-      <span className="font-mono font-black text-sm sm:text-base text-white tracking-tighter">ex</span>
-    ),
+    iconSrc: '/icons/skills/express.svg',
   },
   {
     id: 'nodejs',
     name: 'Node.js',
     category: 'JavaScript Runtime',
-    color: '#339933',
-    glow: 'rgba(51, 153, 51, 0.7)',
-    svg: (
-      <svg viewBox="0 0 24 24" className="w-7 h-7 sm:w-8 sm:h-8" fill="none" stroke="#5FA04E" strokeWidth="2.2">
-        <path d="M12 2l8.5 4.9v9.8L12 21.5 3.5 16.7V6.9L12 2z" />
-        <path d="M12 6.5v11M7 9.5l10 5.5M17 9.5l-10 5.5" strokeWidth="1.8" />
-      </svg>
-    ),
+    color: '#5FA04E',
+    glow: 'rgba(95, 160, 78, 0.7)',
+    iconSrc: '/icons/skills/nodejs.svg',
   },
   {
     id: 'github',
@@ -55,11 +44,7 @@ const OUTER_ICONS: OrbitIconData[] = [
     category: 'Version Control',
     color: '#ffffff',
     glow: 'rgba(255, 255, 255, 0.55)',
-    svg: (
-      <svg viewBox="0 0 24 24" className="w-7 h-7 sm:w-8 sm:h-8 fill-white">
-        <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
-      </svg>
-    ),
+    iconSrc: '/icons/skills/github.svg',
   },
   {
     id: 'git',
@@ -67,11 +52,7 @@ const OUTER_ICONS: OrbitIconData[] = [
     category: 'VCS Engine',
     color: '#F05032',
     glow: 'rgba(240, 80, 50, 0.7)',
-    svg: (
-      <svg viewBox="0 0 24 24" className="w-7 h-7 sm:w-8 sm:h-8 fill-[#F05032]">
-        <path d="M21.7 10.9L13.1 2.3c-.4-.4-1-.4-1.4 0L10.3 3.7l2.8 2.8c.4-.1.9 0 1.2.3.4.4.5 1 .3 1.5l2.7 2.7c.5-.2 1.1-.1 1.5.3.6.6.6 1.5 0 2.1-.6.6-1.5.6-2.1 0-.4-.4-.5-1-.3-1.5l-2.5-2.5v5.4c.2.1.4.3.5.5.6.6.6 1.5 0 2.1-.6.6-1.5.6-2.1 0-.6-.6-.6-1.5 0-2.1.2-.2.4-.4.7-.5V9.4c-.3-.1-.5-.3-.7-.5-.4-.4-.5-1-.3-1.5L9 4.6 2.3 11.3c-.4.4-.4 1 0 1.4l8.6 8.6c.4.4 1 .4 1.4 0l9.4-9.4c.4-.4.4-1 0-1.4z" />
-      </svg>
-    ),
+    iconSrc: '/icons/skills/git.svg',
   },
   {
     id: 'react',
@@ -79,14 +60,7 @@ const OUTER_ICONS: OrbitIconData[] = [
     category: 'UI Library',
     color: '#61DAFB',
     glow: 'rgba(97, 218, 251, 0.7)',
-    svg: (
-      <svg viewBox="0 0 24 24" className="w-7 h-7 sm:w-8 sm:h-8 fill-none stroke-[#61DAFB] stroke-[1.6]">
-        <circle cx="12" cy="12" r="2.4" fill="#61DAFB" />
-        <ellipse cx="12" cy="12" rx="9.5" ry="3.8" />
-        <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)" />
-        <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)" />
-      </svg>
-    ),
+    iconSrc: '/icons/skills/react.svg',
   },
   {
     id: 'nextjs',
@@ -94,11 +68,7 @@ const OUTER_ICONS: OrbitIconData[] = [
     category: 'Fullstack Framework',
     color: '#ffffff',
     glow: 'rgba(255, 255, 255, 0.55)',
-    svg: (
-      <svg viewBox="0 0 24 24" className="w-7 h-7 sm:w-8 sm:h-8 fill-white">
-        <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm3.8 14.5l-4.7-6.2v6.2H9.5V7.5h1.7l4.7 6.3V7.5h1.6v9z" />
-      </svg>
-    ),
+    iconSrc: '/icons/skills/nextjs.svg',
   },
   {
     id: 'tailwind',
@@ -106,11 +76,7 @@ const OUTER_ICONS: OrbitIconData[] = [
     category: 'Styling Engine',
     color: '#06B6D4',
     glow: 'rgba(6, 182, 212, 0.7)',
-    svg: (
-      <svg viewBox="0 0 24 24" className="w-7 h-7 sm:w-8 sm:h-8 fill-[#06B6D4]">
-        <path d="M12 6c-3.3 0-5.3 1.7-6 5 1.3-1.7 2.9-2.3 4.7-1.7 1.1.3 1.8 1.1 2.7 2 1.4 1.4 3 3.1 6.6 3.1 3.3 0 5.3-1.7 6-5-1.3 1.7-2.9 2.3-4.7 1.7-1.1-.3-1.8-1.1-2.7-2C17.2 7.7 15.6 6 12 6zM6 13c-3.3 0-5.3 1.7-6 5 1.3-1.7 2.9-2.3 4.7-1.7 1.1.3 1.8 1.1 2.7 2 1.4 1.4 3 3.1 6.6 3.1 3.3 0 5.3-1.7 6-5-1.3 1.7-2.9 2.3-4.7 1.7-1.1-.3-1.8-1.1-2.7-2C11.2 14.7 9.6 13 6 13z" />
-      </svg>
-    ),
+    iconSrc: '/icons/skills/tailwind.svg',
   },
 ];
 
@@ -121,11 +87,7 @@ const INNER_ICONS: OrbitIconData[] = [
     category: 'Core Language',
     color: '#00599C',
     glow: 'rgba(0, 89, 156, 0.7)',
-    svg: (
-      <div className="w-5 h-5 sm:w-6 sm:h-6 rounded bg-[#00599C] flex items-center justify-center text-white font-black text-xs sm:text-sm">
-        C
-      </div>
-    ),
+    iconSrc: '/icons/skills/c.svg',
   },
   {
     id: 'cpp',
@@ -133,11 +95,7 @@ const INNER_ICONS: OrbitIconData[] = [
     category: 'OOP & DSA',
     color: '#004482',
     glow: 'rgba(0, 68, 130, 0.7)',
-    svg: (
-      <div className="w-5 h-5 sm:w-6 sm:h-6 rounded bg-[#004482] flex items-center justify-center text-white font-black text-[10px] sm:text-xs">
-        C++
-      </div>
-    ),
+    iconSrc: '/icons/skills/cpp.svg',
   },
   {
     id: 'python',
@@ -145,12 +103,7 @@ const INNER_ICONS: OrbitIconData[] = [
     category: 'Backend & Data',
     color: '#3776AB',
     glow: 'rgba(55, 118, 171, 0.7)',
-    svg: (
-      <svg viewBox="0 0 24 24" className="w-5 h-5 sm:w-6 sm:h-6">
-        <path d="M11.9 2c-3.2 0-3 .7-3 2.1v2.1h6.2v.7H6.6C5.2 6.9 4 8 4 10.1c0 2.2 1.2 3.1 2.6 3.1h1.5v-2.1c0-1.4 1.2-2.6 2.6-2.6h4.3c1.2 0 2.1-.9 2.1-2.1V4.2c0-1.4-1.3-2.2-5.2-2.2zm-1.7 1.5c.4 0 .7.3.7.7 0 .4-.3.7-.7.7-.4 0-.7-.3-.7-.7.1-.4.4-.7.7-.7z" fill="#3776AB" />
-        <path d="M12.1 22c3.2 0 3-.7 3-2.1v-2.1H8.9v-.7h8.5c1.4 0 2.6-1.1 2.6-3.2 0-2.2-1.2-3.1-2.6-3.1h-1.5v2.1c0 1.4-1.2 2.6-2.6 2.6H9c-1.2 0-2.1.9-2.1 2.1v2.3c0 1.4 1.3 2.2 5.2 2.2zm1.7-1.5c-.4 0-.7-.3-.7-.7 0-.4.3-.7.7-.7.4 0 .7.3.7.7 0 .4-.3.7-.7.7z" fill="#FFD43B" />
-      </svg>
-    ),
+    iconSrc: '/icons/skills/python.svg',
   },
   {
     id: 'html5',
@@ -158,11 +111,7 @@ const INNER_ICONS: OrbitIconData[] = [
     category: 'Semantic Markup',
     color: '#E34F26',
     glow: 'rgba(227, 79, 38, 0.7)',
-    svg: (
-      <svg viewBox="0 0 24 24" className="w-5 h-5 sm:w-6 sm:h-6 fill-[#E34F26]">
-        <path d="M3 2l1.6 18 7.4 2 7.4-2L21 2H3zm14.4 5.2H8.3l.2 2.4h8.5l-.6 6.5-4.4 1.2-4.4-1.2-.3-3.2h2.2l.2 1.6 2.3.6 2.3-.6.2-2.7H6l-.6-6.8h12.2l-.2 2.2z" />
-      </svg>
-    ),
+    iconSrc: '/icons/skills/html5.svg',
   },
   {
     id: 'css3',
@@ -170,11 +119,7 @@ const INNER_ICONS: OrbitIconData[] = [
     category: 'Responsive Styling',
     color: '#1572B6',
     glow: 'rgba(21, 114, 182, 0.7)',
-    svg: (
-      <svg viewBox="0 0 24 24" className="w-5 h-5 sm:w-6 sm:h-6 fill-[#1572B6]">
-        <path d="M3 2l1.6 18 7.4 2 7.4-2L21 2H3zm14.4 5.2l-.2 2.4H8.5l.2 2.4h8.3l-.6 6.5-4.4 1.2-4.4-1.2-.3-3.2h2.2l.2 1.6 2.3.6 2.3-.6.2-2.7H6.3L5.7 4.8h12.2l-.5 2.4z" />
-      </svg>
-    ),
+    iconSrc: '/icons/skills/css3.svg',
   },
   {
     id: 'javascript',
@@ -182,11 +127,7 @@ const INNER_ICONS: OrbitIconData[] = [
     category: 'ES6+ Logic',
     color: '#F7DF1E',
     glow: 'rgba(247, 223, 30, 0.7)',
-    svg: (
-      <div className="w-5 h-5 sm:w-6 sm:h-6 rounded bg-[#F7DF1E] flex items-center justify-center text-black font-extrabold text-[10px] sm:text-xs leading-none">
-        JS
-      </div>
-    ),
+    iconSrc: '/icons/skills/javascript.svg',
   },
   {
     id: 'typescript',
@@ -194,11 +135,7 @@ const INNER_ICONS: OrbitIconData[] = [
     category: 'Typed Systems',
     color: '#3178C6',
     glow: 'rgba(49, 120, 198, 0.7)',
-    svg: (
-      <div className="w-5 h-5 sm:w-6 sm:h-6 rounded bg-[#3178C6] flex items-center justify-center text-white font-extrabold text-[10px] sm:text-xs leading-none">
-        TS
-      </div>
-    ),
+    iconSrc: '/icons/skills/typescript.svg',
   },
   {
     id: 'postman',
@@ -206,11 +143,7 @@ const INNER_ICONS: OrbitIconData[] = [
     category: 'API Testing',
     color: '#FF6C37',
     glow: 'rgba(255, 108, 55, 0.7)',
-    svg: (
-      <div className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#FF6C37] flex items-center justify-center text-white font-black text-[9px] sm:text-[10px]">
-        POST
-      </div>
-    ),
+    iconSrc: '/icons/skills/postman.svg',
   },
   {
     id: 'canva',
@@ -218,18 +151,11 @@ const INNER_ICONS: OrbitIconData[] = [
     category: 'Design & Visuals',
     color: '#00C4CC',
     glow: 'rgba(0, 196, 204, 0.75)',
-    svg: (
-      <div className="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-[#00C4CC] flex items-center justify-center">
-        <svg viewBox="0 0 24 24" className="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-white">
-          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm3.89 13.91c-1.28 1.4-3.15 1.76-4.91 1.41-1.74-.35-3.08-1.71-3.61-3.37-.58-1.81-.31-3.83.69-5.41.97-1.53 2.59-2.52 4.41-2.57 1.44-.04 2.87.52 3.84 1.57.38.41.34 1.05-.07 1.43-.4.37-1.02.35-1.41-.07-.64-.69-1.58-1.05-2.53-1.02-1.26.04-2.38.74-3.04 1.82-.71 1.15-.89 2.62-.48 3.92.38 1.19 1.34 2.15 2.56 2.39 1.25.25 2.58-.02 3.52-1.05.38-.41 1.02-.45 1.43-.07.41.39.44 1.03.07 1.44z" />
-        </svg>
-      </div>
-    ),
+    iconSrc: '/icons/skills/canva.svg',
   },
 ];
 
 export function ProtectorOrbit() {
-  const [activeTooltip, setActiveTooltip] = useState<string | null>(null);
   const containerRef = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState<number | null>(null);
 
@@ -395,24 +321,21 @@ export function ProtectorOrbit() {
               style={{
                 transform: `translate(${x}px, ${y}px)`,
               }}
-              onMouseEnter={() => setActiveTooltip(icon.name)}
-              onMouseLeave={() => setActiveTooltip(null)}
             >
               {/* Counter-rotation to keep icon upright */}
-              <div className="animate-orbit-outer-icon relative group">
+              <div className="animate-orbit-outer-icon relative">
                 <div
-                  className="w-12 h-12 sm:w-14 sm:h-14 xl:w-[60px] xl:h-[60px] rounded-full bg-[#13192b] border border-white/20 flex items-center justify-center transition-all duration-300 hover:scale-125 hover:border-cyan-400 cursor-pointer"
+                  className="w-12 h-12 sm:w-14 sm:h-14 xl:w-[60px] xl:h-[60px] rounded-full bg-[#13192b] border border-white/20 flex items-center justify-center shadow-lg shadow-black/40"
                 >
-                  {icon.svg}
+                  <Image
+                    src={icon.iconSrc}
+                    alt={icon.name}
+                    width={32}
+                    height={32}
+                    unoptimized
+                    className="w-7 h-7 sm:w-8 sm:h-8 object-contain pointer-events-none select-none drop-shadow-md"
+                  />
                 </div>
-
-                {/* Floating Tooltip */}
-                {activeTooltip === icon.name && (
-                  <div className="absolute -top-10 left-1/2 -translate-x-1/2 px-3 py-1 rounded-lg bg-[#0a0f1d] border border-cyan-400/60 text-xs font-mono text-cyan-200 whitespace-nowrap z-50 animate-in fade-in zoom-in-95 duration-150">
-                    <span className="font-bold">{icon.name}</span>
-                    <span className="text-[10px] text-slate-400 block">{icon.category}</span>
-                  </div>
-                )}
               </div>
             </div>
           );
@@ -434,24 +357,21 @@ export function ProtectorOrbit() {
               style={{
                 transform: `translate(${x}px, ${y}px)`,
               }}
-              onMouseEnter={() => setActiveTooltip(icon.name)}
-              onMouseLeave={() => setActiveTooltip(null)}
             >
               {/* Counter-rotation to keep icon upright */}
-              <div className="animate-orbit-inner-icon relative group">
+              <div className="animate-orbit-inner-icon relative">
                 <div
-                  className="w-10 h-10 sm:w-11 sm:h-11 xl:w-12 xl:h-12 rounded-full bg-[#13192b] border border-white/20 flex items-center justify-center transition-all duration-300 hover:scale-125 hover:border-indigo-400 cursor-pointer"
+                  className="w-10 h-10 sm:w-11 sm:h-11 xl:w-12 xl:h-12 rounded-full bg-[#13192b] border border-white/20 flex items-center justify-center shadow-md shadow-black/40"
                 >
-                  {icon.svg}
+                  <Image
+                    src={icon.iconSrc}
+                    alt={icon.name}
+                    width={24}
+                    height={24}
+                    unoptimized
+                    className="w-5 h-5 sm:w-6 sm:h-6 object-contain pointer-events-none select-none drop-shadow-sm"
+                  />
                 </div>
-
-                {/* Floating Tooltip */}
-                {activeTooltip === icon.name && (
-                  <div className="absolute -top-10 left-1/2 -translate-x-1/2 px-3 py-1 rounded-lg bg-[#0a0f1d] border border-indigo-400/60 text-xs font-mono text-indigo-200 whitespace-nowrap z-50 animate-in fade-in zoom-in-95 duration-150">
-                    <span className="font-bold">{icon.name}</span>
-                    <span className="text-[10px] text-slate-400 block">{icon.category}</span>
-                  </div>
-                )}
               </div>
             </div>
           );
