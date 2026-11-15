@@ -24,6 +24,8 @@ type SkillIconType =
   | 'flask'
   | 'ai'
   | 'cs'
+  | 'redux'
+  | 'webaudio'
   | 'default';
 
 function getSkillIconType(rawName: string): SkillIconType {
@@ -68,8 +70,10 @@ function getSkillIconType(rawName: string): SkillIconType {
   if (name.includes('git') || name.includes('github')) return 'git';
   if (name.includes('postman') || name.includes('api testing')) return 'postman';
   if (name.includes('flask')) return 'flask';
+  if (name.includes('redux')) return 'redux';
+  if (name.includes('audio') || name.includes('webassembly') || name.includes('wasm')) return 'webaudio';
   if (name.includes('ai') || name.includes('claude') || name.includes('copilot') || name.includes('chatgpt')) return 'ai';
-  if (name.includes('cs fundamentals') || name.includes('dsa') || name.includes('oop')) return 'cs';
+  if (name.includes('cs fundamentals') || name.includes('dsa') || name.includes('oop') || name.includes('dbms') || name.includes('operating systems')) return 'cs';
 
   return 'default';
 }
@@ -357,6 +361,29 @@ export function SkillIconBadge({ name, size = 'sm', className = '' }: SkillIconB
             <rect x="16" y="3" width="6" height="6" rx="1.5" />
             <rect x="9" y="15" width="6" height="6" rx="1.5" />
             <path d="M5 9v3a2 2 0 0 0 2 2h5m7-5v3a2 2 0 0 1-2 2h-5m0 0v1" />
+          </svg>
+        </div>
+      );
+
+    case 'redux':
+      return (
+        <div className={`${containerSizes} bg-[#764ABC]/10 border border-[#764ABC]/30 flex items-center justify-center text-[#764ABC] group-hover:scale-110 transition-transform shrink-0 ${className}`}>
+          <svg viewBox="0 0 24 24" className={`${iconSize} fill-current`}>
+            <path d="M12.92 3.66c-.6-.78-1.57-1.16-2.52-1.01-1.39.22-2.39 1.4-2.39 2.81v.83c-1.33.27-2.48 1.15-3.05 2.39-.77 1.66-.4 3.66.92 4.93l-.33.68c-.68 1.41-.43 3.12.63 4.28 1.05 1.15 2.72 1.58 4.2.98.42-.17.81-.43 1.13-.75.64.44 1.41.69 2.21.69 1.66 0 3.12-1.07 3.64-2.65.25-.76.24-1.58-.04-2.33 1.05-.98 1.54-2.43 1.29-3.84-.3-1.68-1.63-2.99-3.3-3.26v-.72c0-1.12-.66-2.13-1.69-2.58l-.69-.4zm-2.91.8c.45-.07.91.11 1.2.49l.64.84-1.03.22c-.68.15-1.29.47-1.8.93v-.81c0-.79.46-1.5 1.18-1.64l-.19-.03zm4.72 6.53c.96.15 1.72.9 1.89 1.86.15.82-.14 1.65-.75 2.22l-.76.71.5.91c.21.38.3.81.25 1.25-.13.93-.84 1.67-1.77 1.83-.49.08-.98-.03-1.4-.3l-.86-.56-.63.8c-.23.29-.53.51-.87.65-1.04.42-2.22.11-2.96-.7-.75-.82-.92-2.02-.44-3.01l.4-.83-.73-.7c-.93-.89-1.19-2.3-.64-3.48.4-1.04 1.34-1.75 2.45-1.84l1.04-.08.31-1c.42-1.35 1.66-2.28 3.08-2.28.4 0 .79.08 1.16.24l.11.05-.2.53c-.31.81-.39 1.69-.23 2.54l.17.91.93.15z"/>
+          </svg>
+        </div>
+      );
+
+    case 'webaudio':
+      return (
+        <div className={`${containerSizes} bg-[#06B6D4]/10 border border-[#06B6D4]/30 flex items-center justify-center text-[#06B6D4] group-hover:scale-110 transition-transform shrink-0 ${className}`}>
+          <svg viewBox="0 0 24 24" className={`${iconSize} fill-none stroke-current stroke-2`}>
+            <path d="M2 10v4" />
+            <path d="M6 6v12" />
+            <path d="M10 3v18" />
+            <path d="M14 8v8" />
+            <path d="M18 5v14" />
+            <path d="M22 10v4" />
           </svg>
         </div>
       );

@@ -140,7 +140,7 @@ export function About() {
                   <Zap className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" /> Current Role
                 </span>
                 <span className="text-[var(--text-primary)] font-semibold text-right">
-                  Frontend Developer at Hindustaan Innovations Private Limited
+                  Full Stack Developer at Hindustaan Innovations Private Limited
                 </span>
               </div>
             </div>

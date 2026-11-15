@@ -4,7 +4,7 @@ import React, { useRef } from 'react';
 import { experience, personalInfo } from '@/data/portfolio';
 import { Badge } from '@/components/ui/Badge';
 import { GlassCard } from '@/components/ui/GlassCard';
-import { Briefcase, Calendar, MapPin, CheckCircle2, GraduationCap, Sparkles, Globe, ArrowUpRight, FileDown, Eye } from 'lucide-react';
+import { Briefcase, Calendar, MapPin, CheckCircle2, GraduationCap, Sparkles, Globe, ArrowUpRight, FileDown, Eye, Trophy } from 'lucide-react';
 import { useGsapContext } from '@/hooks/useGsapContext';
 import { useReducedMotion } from '@/hooks/useReducedMotion';
 import { gsap } from '@/lib/gsap';
@@ -386,6 +386,62 @@ export function Experience() {
               </GlassCard>
             ))}
           </div>
+
+          {/* Achievements & Recognition from Resume */}
+          {personalInfo.achievements && (
+            <div id="achievements" className="mt-16 pt-12 border-t border-[var(--border-subtle)]">
+              <div className="flex items-center gap-2 text-indigo-600 dark:text-indigo-400 text-xs font-mono font-semibold uppercase tracking-wider mb-2 justify-center">
+                <Trophy className="w-4 h-4" />
+                <span>Honors &amp; Distinctions</span>
+              </div>
+              <h3 className="text-2xl sm:text-3xl font-bold text-[var(--text-primary)] text-center mb-8">
+                Achievements &amp; Activities
+              </h3>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                {personalInfo.achievements.map((ach) => (
+                  <GlassCard
+                    key={ach.id}
+                    className="p-5 sm:p-6 border-[var(--border-subtle)] hover:border-indigo-500/40 transition-all duration-300 shadow-lg space-y-2.5 relative overflow-hidden group"
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[11px] font-mono px-2 py-0.5 rounded-md bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 font-semibold">
+                        {ach.badge}
+                      </span>
+                      <span className="text-[11px] font-mono text-[var(--text-muted)]">
+                        {ach.organization}
+                      </span>
+                    </div>
+                    <h4 className="text-sm sm:text-base font-bold text-[var(--text-primary)] group-hover:text-indigo-400 transition-colors">
+                      {ach.title}
+                    </h4>
+                    <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
+                      {ach.description}
+                    </p>
+                  </GlassCard>
+                ))}
+              </div>
+
+              {/* Core Professional Interests */}
+              {personalInfo.interests && (
+                <div className="mt-8 p-5 sm:p-6 rounded-2xl bg-white/[0.02] border border-white/10 text-center">
+                  <span className="text-xs font-mono uppercase tracking-wider text-indigo-400 font-semibold block mb-3">
+                    Core Interests &amp; Focus Areas
+                  </span>
+                  <div className="flex flex-wrap items-center justify-center gap-2">
+                    {personalInfo.interests.map((interest) => (
+                      <span
+                        key={interest}
+                        className="px-3.5 py-1.5 rounded-full text-xs font-mono font-medium bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-700 dark:text-slate-300"
+                      >
+                        &bull; {interest}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
 
           {/* Resume View & Download Callout */}
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3 sm:gap-4">

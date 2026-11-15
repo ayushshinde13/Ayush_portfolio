@@ -54,7 +54,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 </span>
               </h2>
               <p className="text-[11px] text-slate-400 font-mono hidden sm:block">
-                Frontend Developer &amp; MERN Stack Developer
+                Full Stack Developer &amp; MERN Stack Developer
               </p>
             </div>
           </div>
@@ -162,7 +162,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                     AYUSH KUMAR SHINDE
                   </h1>
                   <p className="text-sm text-indigo-400 font-mono mt-1">
-                    Raipur, Chhattisgarh • +91 74705 25135
+                    Raipur, CG • +91 74705 25135
                   </p>
                   <p className="text-xs text-slate-400 mt-1 font-mono">
                     {personalInfo.email}
@@ -178,7 +178,15 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                     <span>{copied ? 'Copied Email!' : 'Copy Email'}</span>
                   </button>
                   <a
-                    href={personalInfo.socials.linkedin}
+                    href="https://ayush-sites.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-3 py-1.5 rounded-lg bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 text-xs font-semibold hover:bg-cyan-500/20 transition-colors"
+                  >
+                    ayush-sites.vercel.app
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/ayush-shinde--"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-3 py-1.5 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-xs font-semibold hover:bg-indigo-500/20 transition-colors"
@@ -186,7 +194,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                     LinkedIn
                   </a>
                   <a
-                    href={personalInfo.socials.github}
+                    href="https://github.com/ayushshinde13"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-3 py-1.5 rounded-lg bg-white/5 border border-white/10 text-slate-300 text-xs font-semibold hover:bg-white/10 transition-colors"
@@ -205,17 +213,17 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10 space-y-3">
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <h3 className="text-base font-bold text-white">
-                      Frontend Developer — Hindustaan Innovations Private Limited
+                      Full Stack Developer — Hindustaan Innovations Private Limited.
                     </h3>
-                    <span className="text-xs font-mono text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-md border border-emerald-500/20">
-                      Current
+                    <span className="text-xs font-mono text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded-md border border-emerald-500/20">
+                      Jul 2026 – Present
                     </span>
                   </div>
                   <ul className="space-y-2 text-xs sm:text-sm text-slate-300 list-disc list-inside">
-                    <li>Working as a Frontend Developer Intern, building and maintaining user-facing features for the company&apos;s products.</li>
-                    <li>Built a real-time chat application, implementing live messaging functionality on the frontend.</li>
-                    <li>Currently developing a Project OS platform for monitoring work and tracking project progress.</li>
-                    <li>Created the food delivery landing page (Bhukkadh) and rider app portfolio (Ghumakkadh).</li>
+                    <li>Created the food delivery landing page and rider app portfolio.</li>
+                    <li>Working as a Full Stack Developer, building and maintaining frontend and backend features for company products.</li>
+                    <li>Built a real-time chat application, implementing live messaging functionality.</li>
+                    <li>Developed a Project OS platform for monitoring work and tracking project progress.</li>
                   </ul>
                 </div>
               </section>
@@ -224,7 +232,7 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               <section className="space-y-3">
                 <div className="flex items-center gap-2 text-indigo-400 font-mono text-xs font-bold uppercase tracking-wider">
                   <Code2 className="w-4 h-4" />
-                  <span>Key Projects</span>
+                  <span>Projects</span>
                 </div>
                 <div className="grid grid-cols-1 gap-4">
                   {/* Taste Pilot */}
@@ -233,45 +241,32 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                       <h4 className="font-bold text-white text-sm sm:text-base">
                         Taste Pilot | Full-Stack Food Ordering Platform
                       </h4>
-                      <a
-                        href="https://taste-pilot-blond.vercel.app/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-xs font-mono text-cyan-400 hover:underline flex items-center gap-1"
-                      >
-                        Live Demo <ExternalLink className="w-3 h-3" />
-                      </a>
+                      <div className="flex items-center gap-3 text-xs font-mono">
+                        <a
+                          href="https://taste-pilot-blond.vercel.app/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-cyan-400 hover:underline flex items-center gap-1"
+                        >
+                          Live <ExternalLink className="w-3 h-3" />
+                        </a>
+                        <a
+                          href="https://github.com/ayushshinde13/taste-pilot"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-slate-400 hover:text-white flex items-center gap-1"
+                        >
+                          GitHub <ExternalLink className="w-3 h-3" />
+                        </a>
+                      </div>
                     </div>
-                    <p className="text-xs font-mono text-slate-400">
+                    <p className="text-xs font-mono text-indigo-300">
                       Stack: Next.js, TypeScript, React, Node.js, Express.js, MongoDB, Socket.IO, Razorpay
                     </p>
-                    <ul className="text-xs sm:text-sm text-slate-300 space-y-1 list-disc list-inside">
-                      <li>Built a full-stack food ordering platform with JWT authentication, cart management, Razorpay integration, and real-time order tracking.</li>
-                      <li>Designed and implemented a secure authentication system using JWT, bcrypt, and protected API routes.</li>
-                    </ul>
-                  </div>
-
-                  {/* Car Rental */}
-                  <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <h4 className="font-bold text-white text-sm sm:text-base">
-                        Car Rental Web Application | Full-Stack MERN Project
-                      </h4>
-                      <a
-                        href="https://github.com/ayushshinde13/car-rental-webapp"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-xs font-mono text-cyan-400 hover:underline flex items-center gap-1"
-                      >
-                        GitHub <ExternalLink className="w-3 h-3" />
-                      </a>
-                    </div>
-                    <p className="text-xs font-mono text-slate-400">
-                      Stack: React.js, Node.js, Express.js, MongoDB, JWT, REST APIs
-                    </p>
-                    <ul className="text-xs sm:text-sm text-slate-300 space-y-1 list-disc list-inside">
-                      <li>Developed a full-stack Car Rental Web Application using MERN stack with secure JWT authentication.</li>
-                      <li>Built features including car browsing, booking, wallet management, user dashboard, and booking history.</li>
+                    <ul className="text-xs sm:text-sm text-slate-300 space-y-1.5 list-disc list-inside">
+                      <li>Built a full-stack food ordering platform with cart management and Razorpay payment integration.</li>
+                      <li>Implemented real-time order tracking using Socket.IO with a Next.js and TypeScript frontend.</li>
+                      <li>Designed a secure authentication system using JWT, bcrypt, and protected API routes.</li>
                     </ul>
                   </div>
 
@@ -281,21 +276,67 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                       <h4 className="font-bold text-white text-sm sm:text-base">
                         Room Finder Application
                       </h4>
-                      <a
-                        href="https://github.com/ayushshinde13/room-finder-mern"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-xs font-mono text-cyan-400 hover:underline flex items-center gap-1"
-                      >
-                        GitHub <ExternalLink className="w-3 h-3" />
-                      </a>
+                      <div className="flex items-center gap-3 text-xs font-mono">
+                        <a
+                          href="https://room-finder-mern.vercel.app/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-cyan-400 hover:underline flex items-center gap-1"
+                        >
+                          Live <ExternalLink className="w-3 h-3" />
+                        </a>
+                        <a
+                          href="https://github.com/ayushshinde13/room-finder-mern"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-slate-400 hover:text-white flex items-center gap-1"
+                        >
+                          GitHub <ExternalLink className="w-3 h-3" />
+                        </a>
+                      </div>
                     </div>
-                    <p className="text-xs font-mono text-slate-400">
+                    <p className="text-xs font-mono text-indigo-300">
                       Stack: React.js, Node.js, Express.js, MongoDB, JWT, REST APIs, Tailwind CSS
                     </p>
-                    <ul className="text-xs sm:text-sm text-slate-300 space-y-1 list-disc list-inside">
-                      <li>Multi-user MERN stack application with JWT-based authentication, RESTful APIs, and full booking management.</li>
-                      <li>Responsive UI with Tailwind CSS for seamless room discovery and booking experience across user roles.</li>
+                    <ul className="text-xs sm:text-sm text-slate-300 space-y-1.5 list-disc list-inside">
+                      <li>Designed a multi-user MERN stack application with full booking management across user roles.</li>
+                      <li>Implemented JWT-based authentication and RESTful APIs using Express.js and MongoDB.</li>
+                      <li>Built a responsive UI with Tailwind CSS for seamless room discovery and booking experience.</li>
+                    </ul>
+                  </div>
+
+                  {/* Edito */}
+                  <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2">
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <h4 className="font-bold text-white text-sm sm:text-base">
+                        Edito | Privacy-First Browser-Based Creative Suite
+                      </h4>
+                      <div className="flex items-center gap-3 text-xs font-mono">
+                        <a
+                          href="https://edit-studio-beta.vercel.app/"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-cyan-400 hover:underline flex items-center gap-1"
+                        >
+                          Live <ExternalLink className="w-3 h-3" />
+                        </a>
+                        <a
+                          href="https://github.com/ayushshinde13/edit_studio"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-slate-400 hover:text-white flex items-center gap-1"
+                        >
+                          GitHub <ExternalLink className="w-3 h-3" />
+                        </a>
+                      </div>
+                    </div>
+                    <p className="text-xs font-mono text-indigo-300">
+                      Stack: Next.js 16, React 19, TypeScript, Tailwind CSS, Web Audio API, WebAssembly, Canvas/WebGL, Express.js, MongoDB
+                    </p>
+                    <ul className="text-xs sm:text-sm text-slate-300 space-y-1.5 list-disc list-inside">
+                      <li>Built an all-in-one creative suite with 57+ routes covering audio, video, and image tools, including AI stem separation, vocal remover, and watermark and background removal.</li>
+                      <li>Engineered 100% client-side processing using Web Audio API, WebAssembly, Canvas, and MediaRecorder, so user media never leaves the device.</li>
+                      <li>Built an Express.js backend with JWT auth guards, rate limiting, and an automated API test suite; added in-memory ZIP export with fflate.</li>
                     </ul>
                   </div>
                 </div>
@@ -310,13 +351,14 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="p-4 rounded-xl bg-white/[0.02] border border-white/10 space-y-1">
                     <div className="flex justify-between items-baseline">
-                      <h4 className="font-bold text-white text-sm">B.Tech — CSE</h4>
-                      <span className="text-xs font-mono text-indigo-400 font-semibold">CGPA: 7.3 / 10</span>
+                      <h4 className="font-bold text-white text-sm">B.Tech — Computer Science &amp; Engineering</h4>
+                      <span className="text-xs font-mono text-indigo-400 font-semibold">Apr – May 2026</span>
                     </div>
+                    <p className="text-xs text-slate-300 font-mono font-medium">CGPA: 7.3 / 10</p>
                     <p className="text-xs text-slate-400">SSIPMT, Raipur (CSVTU Affiliated, AICTE Approved)</p>
                   </div>
                   <div className="p-4 rounded-xl bg-white/[0.02] border border-white/10 space-y-1">
-                    <h4 className="font-bold text-white text-sm">Class XII &amp; Class X</h4>
+                    <h4 className="font-bold text-white text-sm">Higher Secondary (Class XII) &amp; High School (Class X)</h4>
                     <p className="text-xs text-slate-400">Bharat Mata Higher Secondary School, Tatibandh, Raipur</p>
                   </div>
                 </div>
@@ -328,13 +370,14 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   <Sparkles className="w-4 h-4" />
                   <span>Technical Skills</span>
                 </div>
-                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2 text-xs sm:text-sm">
+                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2.5 text-xs sm:text-sm">
                   <p><strong className="text-white">Languages:</strong> <span className="text-slate-300">JavaScript, Python, SQL, HTML5, CSS3</span></p>
                   <p><strong className="text-white">Frontend:</strong> <span className="text-slate-300">React.js, Next.js, TypeScript, Tailwind CSS, Vite, Redux (basics)</span></p>
                   <p><strong className="text-white">Backend:</strong> <span className="text-slate-300">Node.js, Express.js, REST APIs, JWT Authentication</span></p>
                   <p><strong className="text-white">Databases:</strong> <span className="text-slate-300">MongoDB, SQL</span></p>
                   <p><strong className="text-white">Tools:</strong> <span className="text-slate-300">Git, GitHub, VS Code, Postman</span></p>
-                  <p><strong className="text-white">AI Tools:</strong> <span className="text-slate-300">Claude, Cursor, GitHub Copilot, ChatGPT / OpenAI Codex</span></p>
+                  <p><strong className="text-white">CS Fundamentals:</strong> <span className="text-slate-300">DSA, OOPs, DBMS, Operating Systems</span></p>
+                  <p><strong className="text-white">AI Tools:</strong> <span className="text-slate-300">Claude, Cursor, GitHub Copilot, ChatGPT/OpenAI Codex</span></p>
                 </div>
               </section>
 
@@ -345,13 +388,14 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   <span>Achievements &amp; Interests</span>
                 </div>
                 <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10 space-y-3 text-xs sm:text-sm text-slate-300">
-                  <ul className="space-y-1.5 list-disc list-inside">
-                    <li>Graduated B.Tech CSE from SSIPMT Raipur with a 7.3 CGPA.</li>
-                    <li>Independently explored multiple domains, including web development, through self-initiated projects.</li>
-                    <li>Built and deployed Taste Pilot, a live Swiggy-inspired food ordering platform, on Vercel.</li>
+                  <ul className="space-y-2 list-disc list-inside">
+                    <li>Graduated with a B.Tech (CSE) degree in First Division from Chhattisgarh Swami Vivekanand Technical University, Bhilai.</li>
+                    <li>Secured 3rd Prize in an Arduino project competition.</li>
+                    <li>Won 1st Prize (inter-college) and 2nd Prize (zonal) in Group Song at the CSVTU Annual Youth Festival.</li>
+                    <li>Earned the NSS (National Service Scheme) &apos;B&apos; Certificate.</li>
                   </ul>
-                  <p className="pt-2 border-t border-white/10 text-slate-400 font-mono text-xs">
-                    <strong className="text-white">Interests:</strong> Continuous Learning &amp; Growth • Problem Solving • Full-Stack Development • AI-Powered Applications
+                  <p className="pt-2.5 border-t border-white/10 text-slate-300 font-mono text-xs">
+                    <strong className="text-white">Interests:</strong> Continuous Learning &amp; Growth &bull; Problem Solving &bull; Full-Stack Development &bull; AI-Powered Applications
                   </p>
                 </div>
               </section>

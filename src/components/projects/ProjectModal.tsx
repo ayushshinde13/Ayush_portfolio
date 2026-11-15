@@ -64,7 +64,7 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
           <img
             src={project.image}
             alt={project.title}
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-top"
           />
           <div className="absolute bottom-4 left-6">
             <Badge variant={project.category === 'frontend' ? 'default' : 'pulse'} className="mb-2">

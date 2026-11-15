@@ -72,7 +72,7 @@ export function ProjectsExplorer() {
         {/* Stats Overview */}
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 max-w-3xl w-full mt-8">
           <div className="p-3.5 rounded-xl bg-white dark:bg-[var(--bg-card)] border border-slate-200 dark:border-[var(--border-subtle)] shadow-xs flex flex-col items-center">
-            <span className="font-mono text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">6+</span>
+            <span className="font-mono text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">{projects.length}+</span>
             <span className="text-[11px] font-medium text-slate-600 dark:text-slate-400 mt-0.5">Live Deployed Apps</span>
           </div>
           <div className="p-3.5 rounded-xl bg-white dark:bg-[var(--bg-card)] border border-slate-200 dark:border-[var(--border-subtle)] shadow-xs flex flex-col items-center">

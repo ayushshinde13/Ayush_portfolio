@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="editoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c101b" />
+      <stop offset="100%" stop-color="#14132b" />
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" />
+      <stop offset="50%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(99,102,241,0.25)" />
+      <stop offset="100%" stop-color="rgba(168,85,247,0.05)" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" rx="16" fill="url(#editoBg)" />
+
+  <!-- Subtle Studio Grid -->
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="160" y1="0" x2="160" y2="500" />
+    <line x1="320" y1="0" x2="320" y2="500" />
+    <line x1="480" y1="0" x2="480" y2="500" />
+    <line x1="640" y1="0" x2="640" y2="500" />
+  </g>
+
+  <!-- Central Multi-Track Audio &amp; Video Canvas Window -->
+  <g transform="translate(60, 50)">
+    <!-- Container Window -->
+    <rect width="680" height="350" rx="16" fill="#0d121f" stroke="#6366F1" stroke-width="1.5" stroke-opacity="0.4" />
+
+    <!-- Window Top Header Bar -->
+    <rect width="680" height="42" rx="16" fill="#131a2c" />
+    <rect y="26" width="680" height="16" fill="#131a2c" />
+    <circle cx="24" cy="21" r="5" fill="#EF4444" />
+    <circle cx="40" cy="21" r="5" fill="#F59E0B" />
+    <circle cx="56" cy="21" r="5" fill="#10B981" />
+
+    <text x="340" y="26" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" text-anchor="middle">
+      Edito Creative Studio &#8226; 100% Client-Side WebAssembly Studio
+    </text>
+
+    <!-- Top Badge in Header: 57+ Routes -->
+    <g transform="translate(560, 11)">
+      <rect width="96" height="20" rx="10" fill="rgba(99,102,241,0.2)" stroke="rgba(99,102,241,0.4)" stroke-width="1" />
+      <text x="48" y="14" fill="#A5B4FC" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle">57+ TOOLS</text>
+    </g>
+
+    <!-- Track 1: AI Stem Separation (Vocals) -->
+    <g transform="translate(30, 60)">
+      <rect width="620" height="64" rx="10" fill="#161e31" stroke="rgba(99,102,241,0.2)" stroke-width="1" />
+      
+      <!-- Vector Mic Icon -->
+      <g transform="translate(20, 16)">
+        <rect x="5" y="2" width="6" height="11" rx="3" fill="#818CF8" />
+        <path d="M2 7a6 6 0 0 0 12 0M8 13v4m-3 0h6" stroke="#818CF8" stroke-width="1.5" stroke-linecap="round" fill="none" />
+      </g>
+      <text x="44" y="32" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Vocals &amp; Acapella</text>
+      <text x="44" y="48" fill="#818CF8" font-family="system-ui, sans-serif" font-size="9" font-weight="600">AI STEM SEPARATED</text>
+
+      <!-- Waveform Bars -->
+      <g transform="translate(180, 14)">
+        <path d="M 0 18 Q 20 2, 40 18 T 80 18 T 120 18 T 160 18 T 200 18 T 240 18 T 280 18 T 320 18 T 360 18 T 400 18" fill="none" stroke="url(#waveGrad)" stroke-width="3" />
+        <rect x="10" y="8" width="4" height="20" rx="2" fill="#818CF8" />
+        <rect x="22" y="4" width="4" height="28" rx="2" fill="#A78BFA" />
+        <rect x="34" y="10" width="4" height="16" rx="2" fill="#818CF8" />
+        <rect x="46" y="2" width="4" height="32" rx="2" fill="#EC4899" />
+        <rect x="58" y="6" width="4" height="24" rx="2" fill="#A78BFA" />
+        <rect x="70" y="12" width="4" height="12" rx="2" fill="#818CF8" />
+        <rect x="82" y="5" width="4" height="26" rx="2" fill="#EC4899" />
+        <rect x="94" y="2" width="4" height="32" rx="2" fill="#818CF8" />
+        <rect x="106" y="8" width="4" height="20" rx="2" fill="#A78BFA" />
+        <rect x="118" y="11" width="4" height="14" rx="2" fill="#818CF8" />
+        <rect x="130" y="3" width="4" height="30" rx="2" fill="#EC4899" />
+        <rect x="142" y="7" width="4" height="22" rx="2" fill="#818CF8" />
+        <rect x="154" y="12" width="4" height="12" rx="2" fill="#A78BFA" />
+        <rect x="166" y="4" width="4" height="28" rx="2" fill="#818CF8" />
+        <rect x="178" y="9" width="4" height="18" rx="2" fill="#EC4899" />
+        <rect x="190" y="1" width="4" height="34" rx="2" fill="#A78BFA" />
+        <rect x="202" y="6" width="4" height="24" rx="2" fill="#818CF8" />
+        <rect x="214" y="10" width="4" height="16" rx="2" fill="#EC4899" />
+        <rect x="226" y="3" width="4" height="30" rx="2" fill="#818CF8" />
+        <rect x="238" y="8" width="4" height="20" rx="2" fill="#A78BFA" />
+        <rect x="250" y="12" width="4" height="12" rx="2" fill="#818CF8" />
+        <rect x="262" y="5" width="4" height="26" rx="2" fill="#EC4899" />
+        <rect x="274" y="2" width="4" height="32" rx="2" fill="#818CF8" />
+        <rect x="286" y="7" width="4" height="22" rx="2" fill="#A78BFA" />
+        <rect x="298" y="11" width="4" height="14" rx="2" fill="#818CF8" />
+        <rect x="310" y="4" width="4" height="28" rx="2" fill="#EC4899" />
+        <rect x="322" y="9" width="4" height="18" rx="2" fill="#818CF8" />
+        <rect x="334" y="2" width="4" height="32" rx="2" fill="#A78BFA" />
+        <rect x="346" y="8" width="4" height="20" rx="2" fill="#818CF8" />
+        <rect x="358" y="12" width="4" height="12" rx="2" fill="#EC4899" />
+        <rect x="370" y="5" width="4" height="26" rx="2" fill="#818CF8" />
+        <rect x="382" y="1" width="4" height="34" rx="2" fill="#A78BFA" />
+        <rect x="394" y="7" width="4" height="22" rx="2" fill="#818CF8" />
+        <rect x="406" y="10" width="4" height="16" rx="2" fill="#EC4899" />
+      </g>
+    </g>
+
+    <!-- Track 2: Video &amp; Watermark Remover Engine -->
+    <g transform="translate(30, 136)">
+      <rect width="620" height="64" rx="10" fill="#161e31" stroke="rgba(6,182,212,0.2)" stroke-width="1" />
+      
+      <!-- Vector Video Icon -->
+      <g transform="translate(20, 18)">
+        <rect x="1" y="3" width="12" height="10" rx="2" fill="#22D3EE" />
+        <polygon points="13,6 18,3 18,13 13,10" fill="#22D3EE" />
+      </g>
+      <text x="44" y="32" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Video Studio</text>
+      <text x="44" y="48" fill="#22D3EE" font-family="system-ui, sans-serif" font-size="9" font-weight="600">SMART TEXTURE HEAL</text>
+
+      <!-- Video Frames Simulation -->
+      <g transform="translate(180, 12)">
+        <rect x="0" y="0" width="75" height="40" rx="6" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
+        <rect x="85" y="0" width="75" height="40" rx="6" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
+        <rect x="170" y="0" width="75" height="40" rx="6" fill="#0f172a" stroke="#06B6D4" stroke-width="1.5" />
+        <rect x="255" y="0" width="75" height="40" rx="6" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
+        <rect x="340" y="0" width="75" height="40" rx="6" fill="#0f172a" stroke="rgba(255,255,255,0.1)" />
+
+        <!-- Selection box on frame 3 -->
+        <rect x="205" y="8" width="30" height="18" rx="2" fill="rgba(6,182,212,0.2)" stroke="#22D3EE" stroke-width="1" stroke-dasharray="3,2" />
+        <text x="210" y="36" fill="#67E8F9" font-family="system-ui, sans-serif" font-size="7">0% Blur</text>
+      </g>
+    </g>
+
+    <!-- Track 3: Privacy &amp; WebAssembly Engine Status -->
+    <g transform="translate(30, 212)">
+      <rect width="620" height="114" rx="10" fill="#111827" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+
+      <!-- Feature Pill 1: 100% Client-Side -->
+      <g transform="translate(20, 20)">
+        <rect width="180" height="74" rx="8" fill="#1e293b" stroke="rgba(16,185,129,0.3)" stroke-width="1" />
+        <circle cx="28" cy="37" r="12" fill="rgba(16,185,129,0.15)" />
+        <path d="M24 37l3 3 6-6" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        <text x="50" y="32" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="11" font-weight="700">100% Client-Side</text>
+        <text x="50" y="48" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="9">Zero Cloud Media Upload</text>
+      </g>
+
+      <!-- Feature Pill 2: Web Audio API &amp; WASM -->
+      <g transform="translate(220, 20)">
+        <rect width="180" height="74" rx="8" fill="#1e293b" stroke="rgba(99,102,241,0.3)" stroke-width="1" />
+        <circle cx="28" cy="37" r="12" fill="rgba(99,102,241,0.15)" />
+        <polygon points="29,28 23,37 28,37 26,45 34,35 29,35" fill="#818CF8" />
+        <text x="50" y="32" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="11" font-weight="700">WebAudio + WASM</text>
+        <text x="50" y="48" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="9">Local Neural Signal Graph</text>
+      </g>
+
+      <!-- Feature Pill 3: In-Memory ZIP &amp; Express -->
+      <g transform="translate(420, 20)">
+        <rect width="180" height="74" rx="8" fill="#1e293b" stroke="rgba(236,72,153,0.3)" stroke-width="1" />
+        <circle cx="28" cy="37" r="12" fill="rgba(236,72,153,0.15)" />
+        <path d="M28 29c-1 3-3 4-3 6a3 3 0 0 0 6 0c0-2-2-4-3-6z" fill="#F472B6" />
+        <text x="50" y="32" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Express + JWT Guard</text>
+        <text x="50" y="48" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="9">fflate In-Memory Packaging</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom Brand Pill -->
+  <g transform="translate(60, 425)">
+    <rect width="320" height="36" rx="18" fill="rgba(0,0,0,0.6)" stroke="rgba(255,255,255,0.15)" />
+    <circle cx="22" cy="18" r="5" fill="#6366F1" />
+    <text x="38" y="23" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Edito &#8226; Privacy-First Creative Suite</text>
+  </g>
+</svg>

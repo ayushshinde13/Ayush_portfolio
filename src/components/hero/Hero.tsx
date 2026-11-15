@@ -166,7 +166,7 @@ export function Hero() {
             </strong>
             <span className="subtitle-token inline-block text-white font-medium">, a</span>{' '}
             <span className="subtitle-token inline-block font-extrabold text-white">
-              Frontend Developer &amp; MERN Stack Developer
+              Full Stack Developer &amp; MERN Stack Developer
             </span>
             <span className="subtitle-token inline-block text-white font-medium">.</span>{' '}
             <span className="subtitle-token inline-block text-white font-medium">
