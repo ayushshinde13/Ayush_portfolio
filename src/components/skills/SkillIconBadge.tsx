@@ -26,30 +26,36 @@ type SkillIconType =
   | 'cs'
   | 'redux'
   | 'webaudio'
+  | 'webrtc'
+  | 'seo'
   | 'default';
 
 function getSkillIconType(rawName: string): SkillIconType {
   const name = rawName.trim().toLowerCase();
 
   // 1. Exact full-name matches for portfolio data
-  if (name === 'html5 semantic & a11y') return 'html5';
-  if (name === 'react.js & next.js') return 'react';
-  if (name === 'typescript & javascript (es6+)') return 'typescript';
-  if (name === 'c & c++') return 'cpp';
-  if (name === 'tailwind css & modern css') return 'tailwind';
-  if (name === 'vite & frontend tooling') return 'vite';
-  if (name === 'framer motion & gsap') return 'motion';
+  if (name === 'html5 & css3') return 'html5';
+  if (name === 'react.js, next.js & react native') return 'react';
+  if (name === 'javascript (es6+) & typescript') return 'typescript';
+  if (name === 'tailwind css, shadcn/ui & radix ui') return 'tailwind';
+  if (name === 'redux, framer motion, gsap & vite') return 'redux';
   if (name === 'node.js & express.js') return 'nodejs';
+  if (name === 'flask & python backends') return 'flask';
   if (name === 'mongodb & mongoose') return 'mongodb';
-  if (name === 'jwt & authentication') return 'jwt';
-  if (name === 'streamlit & flask') return 'streamlit';
-  if (name === 'socket.io & websockets') return 'socketio';
-  if (name === 'sql & relational dbs') return 'sql';
-  if (name === 'python') return 'python';
-  if (name === 'git & github') return 'git';
-  if (name === 'postman & api testing') return 'postman';
-  if (name === 'ai engineering tools') return 'ai';
-  if (name === 'cs fundamentals (dsa/oop)') return 'cs';
+  if (name === 'rest apis & jwt authentication') return 'jwt';
+  if (name === 'socket.io (websockets)') return 'socketio';
+  if (name === 'postgresql, mysql, sqlite & sql') return 'sql';
+  if (name === 'python & sql') return 'python';
+  if (name === 'git, github & postman') return 'git';
+  if (name === 'google gemini & ollama') return 'ai';
+  if (name === 'livekit, deepgram & murf falcon') return 'ai';
+  if (name === 'ai voice agents & llm integration') return 'ai';
+  if (name === 'webrtc & mediasoup') return 'webrtc';
+  if (name === 'web audio api & webassembly') return 'webaudio';
+  if (name === 'webgpu, canvas api & webgl') return 'webaudio';
+  if (name === 'admin panels, razorpay, bcrypt & e2ee') return 'jwt';
+  if (name === 'seo (aeo/aio/geo) & cloud deployments') return 'seo';
+  if (name === 'cs fundamentals (dsa, oops, dbms, os)') return 'cs';
 
   // 2. Keyword fallbacks
   if (name.includes('html') || name.includes('a11y')) return 'html5';
@@ -57,22 +63,24 @@ function getSkillIconType(rawName: string): SkillIconType {
   if (name.includes('react') || name.includes('next')) return 'react';
   if (name.includes('typescript') || name.includes('javascript') || name.includes('es6')) return 'typescript';
   if (name.includes('c++') || name.startsWith('c &') || name.includes('c / c++')) return 'cpp';
-  if (name.includes('tailwind')) return 'tailwind';
+  if (name.includes('tailwind') || name.includes('shadcn') || name.includes('radix')) return 'tailwind';
   if (name.includes('vite') || name.includes('tooling')) return 'vite';
   if (name.includes('framer') || name.includes('gsap') || name.includes('motion')) return 'motion';
+  if (name.includes('flask')) return 'flask';
   if (name.includes('node') || name.includes('express')) return 'nodejs';
   if (name.includes('mongo') || name.includes('mongoose')) return 'mongodb';
-  if (name.includes('jwt') || name.includes('auth')) return 'jwt';
-  if (name.includes('streamlit') || name.includes('flask')) return 'streamlit';
+  if (name.includes('jwt') || name.includes('auth') || name.includes('e2ee') || name.includes('bcrypt')) return 'jwt';
+  if (name.includes('streamlit')) return 'streamlit';
   if (name.includes('socket') || name.includes('websocket')) return 'socketio';
-  if (name.includes('sql') || name.includes('relational') || name.includes('database')) return 'sql';
+  if (name.includes('sql') || name.includes('postgres') || name.includes('mysql') || name.includes('sqlite')) return 'sql';
   if (name.includes('python')) return 'python';
   if (name.includes('git') || name.includes('github')) return 'git';
   if (name.includes('postman') || name.includes('api testing')) return 'postman';
-  if (name.includes('flask')) return 'flask';
   if (name.includes('redux')) return 'redux';
-  if (name.includes('audio') || name.includes('webassembly') || name.includes('wasm')) return 'webaudio';
-  if (name.includes('ai') || name.includes('claude') || name.includes('copilot') || name.includes('chatgpt')) return 'ai';
+  if (name.includes('webrtc') || name.includes('mediasoup')) return 'webrtc';
+  if (name.includes('audio') || name.includes('webassembly') || name.includes('wasm') || name.includes('webgpu') || name.includes('webgl')) return 'webaudio';
+  if (name.includes('seo') || name.includes('deploy')) return 'seo';
+  if (name.includes('ai') || name.includes('gemini') || name.includes('ollama') || name.includes('livekit') || name.includes('deepgram') || name.includes('murf')) return 'ai';
   if (name.includes('cs fundamentals') || name.includes('dsa') || name.includes('oop') || name.includes('dbms') || name.includes('operating systems')) return 'cs';
 
   return 'default';
@@ -384,6 +392,32 @@ export function SkillIconBadge({ name, size = 'sm', className = '' }: SkillIconB
             <path d="M14 8v8" />
             <path d="M18 5v14" />
             <path d="M22 10v4" />
+          </svg>
+        </div>
+      );
+
+    case 'webrtc':
+      return (
+        <div className={`${containerSizes} bg-[#22D3EE]/10 border border-[#22D3EE]/30 flex items-center justify-center text-[#22D3EE] group-hover:scale-110 transition-transform shrink-0 ${className}`}>
+          <svg viewBox="0 0 24 24" className={`${iconSize} fill-none stroke-current stroke-2`}>
+            <circle cx="12" cy="12" r="3" />
+            <path d="M5 12a7 7 0 0 1 7-7" />
+            <path d="M19 12a7 7 0 0 1-7 7" />
+            <path d="M2 12a10 10 0 0 1 10-10" />
+            <path d="M22 12a10 10 0 0 1-10 10" />
+          </svg>
+        </div>
+      );
+
+    case 'seo':
+      return (
+        <div className={`${containerSizes} bg-[#10B981]/10 border border-[#10B981]/30 flex items-center justify-center text-[#10B981] group-hover:scale-110 transition-transform shrink-0 ${className}`}>
+          <svg viewBox="0 0 24 24" className={`${iconSize} fill-none stroke-current stroke-2`}>
+            <circle cx="12" cy="12" r="9" />
+            <path d="M3.6 9h16.8" />
+            <path d="M3.6 15h16.8" />
+            <path d="M12 3a14.5 14.5 0 0 1 0 18" />
+            <path d="M12 3a14.5 14.5 0 0 0 0 18" />
           </svg>
         </div>
       );

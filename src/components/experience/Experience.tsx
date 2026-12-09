@@ -148,7 +148,7 @@ export function Experience() {
           </span>
         </h2>
         <p className="max-w-xl text-sm sm:text-base text-[var(--text-secondary)] mt-4">
-          Building production-grade web applications, real-time messaging architectures, and MERN stack projects.
+          Building production full-stack web apps, real-time Socket.IO &amp; WebRTC platforms, admin panels, and AI voice agents.
         </p>
       </div>
 
@@ -240,8 +240,8 @@ export function Experience() {
                         </span>
                         <span className="leading-snug">
                           {entry.current
-                            ? 'Production React/Next.js Apps, Live WebSockets & Project OS Platform'
-                            : 'Full-Stack MERN Architecture, JWT Security & Cloud Deployments'}
+                            ? 'Production Next.js/MERN Apps, WebRTC Chat, Admin Panels & SEO/AEO/AIO/GEO'
+                            : 'Full-Stack MERN, AI Voice Agents, JWT/bcrypt Security & Cloud Deployments'}
                         </span>
                       </div>
                     </div>
@@ -392,10 +392,10 @@ export function Experience() {
             <div id="achievements" className="mt-16 pt-12 border-t border-[var(--border-subtle)]">
               <div className="flex items-center gap-2 text-indigo-600 dark:text-indigo-400 text-xs font-mono font-semibold uppercase tracking-wider mb-2 justify-center">
                 <Trophy className="w-4 h-4" />
-                <span>Honors &amp; Distinctions</span>
+                <span>Certifications &amp; Distinctions</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-bold text-[var(--text-primary)] text-center mb-8">
-                Achievements &amp; Activities
+                Certifications &amp; Achievements
               </h3>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
@@ -454,7 +454,7 @@ export function Experience() {
               <span>View Resume in Portfolio</span>
             </button>
             <a
-              href="/resume.pdf"
+              href={personalInfo.resumeUrl}
               download="Ayush_Kumar_Shinde_Resume.pdf"
               className="inline-flex items-center gap-2.5 px-5 py-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 hover:text-white font-semibold text-sm transition-all duration-300 hover:scale-103 cursor-pointer"
             >

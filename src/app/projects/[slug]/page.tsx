@@ -83,8 +83,8 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
         {/* Project Hero Header */}
         <div className="space-y-4 mb-10">
           <div className="flex flex-wrap items-center gap-2">
-            <Badge variant={project.category === 'frontend' ? 'default' : 'pulse'}>
-              <span>{project.categoryLabel || (project.category === 'frontend' ? 'Frontend Craft' : 'MERN Stack Projects')}</span>
+            <Badge variant="pulse">
+              <span>{project.categoryLabel || 'Full-Stack Projects'}</span>
             </Badge>
             <span className="text-xs font-mono text-[var(--text-muted)] bg-white/5 px-2.5 py-1 rounded-full border border-white/5">
               Year {project.year}
@@ -238,7 +238,7 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                 <div className="flex justify-between">
                   <span className="text-[var(--text-muted)]">Category:</span>
                   <span className="text-[var(--text-primary)] font-semibold">
-                    {project.categoryLabel || (project.category === 'frontend' ? 'Frontend Craft' : 'MERN Stack Projects')}
+                    {project.categoryLabel || 'Full-Stack Projects'}
                   </span>
                 </div>
                 <div className="flex justify-between">

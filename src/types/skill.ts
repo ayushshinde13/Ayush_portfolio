@@ -1,4 +1,10 @@
-export type SkillCategory = 'Frontend & Motion' | 'Backend & Cloud' | 'Languages & Runtimes' | 'DevOps & Tooling';
+export type SkillCategory =
+  | 'Backend & Databases'
+  | 'AI & Voice'
+  | 'Real-Time & Media'
+  | 'Frontend & Mobile'
+  | 'Languages'
+  | 'Tools & CS Core';
 
 export interface SkillItem {
   name: string;

@@ -29,7 +29,7 @@ export default function ResumePage() {
 
         <div className="flex items-center gap-2 sm:gap-3">
           <a
-            href="/resume.pdf"
+            href={personalInfo.resumeUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white text-xs font-semibold transition-all cursor-pointer"
@@ -39,7 +39,7 @@ export default function ResumePage() {
           </a>
 
           <a
-            href="/resume.pdf"
+            href={personalInfo.resumeUrl}
             download="Ayush_Kumar_Shinde_Resume.pdf"
             className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-xl bg-white hover:bg-slate-200 border border-white text-slate-950 text-xs font-semibold transition-all cursor-pointer"
           >
@@ -53,7 +53,7 @@ export default function ResumePage() {
       <main className="flex-1 w-full h-[calc(100vh-60px)] p-2 sm:p-4 max-w-6xl mx-auto flex flex-col">
         <div className="flex-1 w-full rounded-2xl overflow-hidden border border-white/10 bg-[#161a24] shadow-2xl">
           <iframe
-            src="/resume.pdf#view=FitH&toolbar=1"
+            src={`${personalInfo.resumeUrl}#view=FitH&toolbar=1`}
             title={`${personalInfo.name} Resume`}
             className="w-full h-full border-0"
           />

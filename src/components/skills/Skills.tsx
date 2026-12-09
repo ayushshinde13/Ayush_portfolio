@@ -78,7 +78,7 @@ export function Skills() {
           </span>
         </h2>
         <p className="max-w-xl text-sm sm:text-base text-[var(--text-secondary)] mt-4">
-          Battle-tested toolchains, frameworks, and low-level protocols honed across enterprise production systems and cutting-edge creative experiments.
+          Full-stack engineering across MERN, Next.js, PostgreSQL, real-time WebRTC &amp; Socket.IO, AI voice agents, and cloud deployments.
         </p>
       </div>
 

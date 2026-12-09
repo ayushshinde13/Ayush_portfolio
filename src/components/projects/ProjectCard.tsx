@@ -79,8 +79,8 @@ export function ProjectCard({ project, onQuickView }: ProjectCardProps) {
         {/* Floating Category Badge */}
         <div className="absolute top-3.5 left-3.5 z-10">
           <Badge
-            variant={project.category === 'frontend' ? 'default' : 'pulse'}
-            pulseColor={project.category === 'frontend' ? 'bg-indigo-400' : 'bg-emerald-400'}
+            variant="pulse"
+            pulseColor="bg-emerald-400"
           >
             <span>{project.categoryLabel}</span>
           </Badge>

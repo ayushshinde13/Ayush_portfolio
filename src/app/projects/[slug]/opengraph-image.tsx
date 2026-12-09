@@ -15,7 +15,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
   const title = project ? project.title : personalInfo.name;
   const tagline = project ? project.tagline : personalInfo.tagline;
   const category = project
-    ? project.categoryLabel || (project.category === 'frontend' ? 'Frontend Craft' : 'MERN Stack Projects')
+    ? project.categoryLabel || 'Full-Stack Projects'
     : 'Selected Work';
 
   return new ImageResponse(

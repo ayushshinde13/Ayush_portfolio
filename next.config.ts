@@ -33,6 +33,24 @@ const nextConfig: NextConfig = {
           },
         ],
       },
+      {
+        source: '/resume.pdf',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=0, must-revalidate',
+          },
+        ],
+      },
+      {
+        source: '/Ayush_Kumar_Shinde_Resume.pdf',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=0, must-revalidate',
+          },
+        ],
+      },
     ];
   },
 };

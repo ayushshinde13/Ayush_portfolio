@@ -157,10 +157,10 @@ export function About() {
                 <span className="text-purple-400">const</span> status = &#123;
               </p>
               <p className="pl-4 text-slate-400">
-                passion: <span className="text-emerald-400">&apos;60fps UI & Edge Computing&apos;</span>,
+                focus: <span className="text-emerald-400">&apos;Full-Stack, Real-Time &amp; AI&apos;</span>,
               </p>
               <p className="pl-4 text-slate-400">
-                shippingSpeed: <span className="text-cyan-400">&apos;Extreme&apos;</span>,
+                stack: <span className="text-cyan-400">&apos;MERN, Next.js, WebRTC, Python&apos;</span>,
               </p>
               <p className="pl-4 text-slate-400">
                 openToCollaborate: <span className="text-amber-400">true</span>
@@ -195,7 +195,7 @@ export function About() {
               <span>View Resume in Portfolio</span>
             </button>
             <a
-              href="/resume.pdf"
+              href={personalInfo.resumeUrl}
               download="Ayush_Kumar_Shinde_Resume.pdf"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-200 hover:text-white font-semibold text-xs sm:text-sm transition-all duration-200 hover:scale-102 cursor-pointer"
             >

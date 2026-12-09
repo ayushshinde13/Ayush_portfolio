@@ -146,12 +146,12 @@ const INNER_ICONS: OrbitIconData[] = [
     iconSrc: '/icons/skills/postman.svg',
   },
   {
-    id: 'canva',
-    name: 'Canva',
-    category: 'Design & Visuals',
-    color: '#00C4CC',
-    glow: 'rgba(0, 196, 204, 0.75)',
-    iconSrc: '/icons/skills/canva.svg',
+    id: 'socketio',
+    name: 'Socket.IO',
+    category: 'Real-Time WebSockets',
+    color: '#25C2A0',
+    glow: 'rgba(37, 194, 160, 0.75)',
+    iconSrc: '/icons/skills/socketio.svg',
   },
 ];
 

@@ -64,36 +64,36 @@ export function SkillsExplorer() {
           </span>
         </h1>
         <p className="max-w-2xl text-base sm:text-lg text-slate-700 dark:text-[var(--text-secondary)] mt-4 leading-relaxed">
-          A granular overview of frameworks, system architectures, state machines, and protocols I deploy to build high-performance software.
+          Full-stack architecture across backend APIs, relational &amp; NoSQL databases, real-time WebRTC/Socket.IO systems, and AI voice agents.
         </p>
 
         {/* Core Pillars */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl w-full mt-8">
           <div className="p-4 rounded-2xl bg-white dark:bg-[var(--bg-card)] border border-slate-200 dark:border-[var(--border-subtle)] shadow-xs text-left">
             <div className="w-8 h-8 rounded-lg bg-indigo-50 dark:bg-indigo-500/10 flex items-center justify-center text-indigo-600 dark:text-indigo-400 mb-2">
-              <Zap className="w-4 h-4" />
+              <Database className="w-4 h-4" />
             </div>
-            <h2 className="font-bold text-sm text-slate-900 dark:text-white">Performant UI Engineering</h2>
+            <h2 className="font-bold text-sm text-slate-900 dark:text-white">Backend &amp; Databases</h2>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">
-              React 19 &amp; Next.js 16 App Router architectures tuned for 98+ Lighthouse scores and sub-second TTFB.
+              Node.js, Express.js, Flask, MongoDB, PostgreSQL, MySQL, SQLite, JWT/bcrypt security, and Razorpay payments.
             </p>
           </div>
           <div className="p-4 rounded-2xl bg-white dark:bg-[var(--bg-card)] border border-slate-200 dark:border-[var(--border-subtle)] shadow-xs text-left">
             <div className="w-8 h-8 rounded-lg bg-cyan-50 dark:bg-cyan-500/10 flex items-center justify-center text-cyan-700 dark:text-cyan-400 mb-2">
-              <Database className="w-4 h-4" />
+              <Zap className="w-4 h-4" />
             </div>
-            <h2 className="font-bold text-sm text-slate-900 dark:text-white">MERN Stack &amp; Reliability</h2>
+            <h2 className="font-bold text-sm text-slate-900 dark:text-white">AI Voice &amp; Real-Time</h2>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">
-              RESTful APIs with Express &amp; MongoDB, secure JWT authentication, and transactional payment pipelines.
+              Google Gemini, Ollama, LiveKit, Deepgram, Murf Falcon voice agents alongside Socket.IO, WebRTC &amp; Mediasoup.
             </p>
           </div>
           <div className="p-4 rounded-2xl bg-white dark:bg-[var(--bg-card)] border border-slate-200 dark:border-[var(--border-subtle)] shadow-xs text-left">
             <div className="w-8 h-8 rounded-lg bg-emerald-50 dark:bg-emerald-500/10 flex items-center justify-center text-emerald-700 dark:text-emerald-400 mb-2">
               <Flame className="w-4 h-4" />
             </div>
-            <h2 className="font-bold text-sm text-slate-900 dark:text-white">Kinetic Motion Design</h2>
+            <h2 className="font-bold text-sm text-slate-900 dark:text-white">Full-Stack Apps &amp; SEO</h2>
             <p className="text-xs text-slate-600 dark:text-slate-400 mt-1 leading-relaxed">
-              Silky smooth 60fps ScrollTrigger timelines, Lenis inertia scrolling, and interactive micro-animations.
+              Next.js 16, React 19, React Native, shadcn/ui admin panels, SEO/AEO/AIO/GEO, Docker, Railway, Render, Netlify &amp; Vercel.
             </p>
           </div>
         </div>
@@ -171,7 +171,7 @@ export function SkillsExplorer() {
           See These Skills in Production
         </h2>
         <p className="text-sm sm:text-base text-slate-600 dark:text-[var(--text-secondary)] max-w-xl mx-auto mb-6 leading-relaxed">
-          From live WebSocket chat systems at Hindustaan Innovations Private Limited to MERN stack e-commerce with payment processing, explore the live deployed products.
+          From real-time WebRTC &amp; Socket.IO systems at Hindustaan Innovations Private Limited to AI voice agents and MERN apps, explore the full-stack builds.
         </p>
         <Link href="/projects">
           <Button size="lg" variant="primary" rightIcon={<ArrowRight className="w-4 h-4" />}>

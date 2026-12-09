@@ -1,4 +1,4 @@
-# Ayush Kumar Shinde — Frontend Developer & Full-Stack Engineer Portfolio
+# Ayush Kumar Shinde — Full Stack Developer Portfolio
 
 A production-grade, motion-rich personal portfolio website built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS v4**, **GSAP & ScrollTrigger**, and **Lenis** smooth scrolling.
 

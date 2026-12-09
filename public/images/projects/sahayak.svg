@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="sahayakBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080d16" />
+      <stop offset="100%" stop-color="#0f1b2d" />
+    </linearGradient>
+    <linearGradient id="sahayakAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="50%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <radialGradient id="micGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(16,185,129,0.3)" />
+      <stop offset="65%" stop-color="rgba(245,158,11,0.1)" />
+      <stop offset="100%" stop-color="rgba(8,13,22,0)" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" rx="16" fill="url(#sahayakBg)" />
+
+  <!-- Subtle Grid -->
+  <g opacity="0.06" stroke="#FFFFFF" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100" />
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="300" x2="800" y2="300" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="160" y1="0" x2="160" y2="500" />
+    <line x1="320" y1="0" x2="320" y2="500" />
+    <line x1="480" y1="0" x2="480" y2="500" />
+    <line x1="640" y1="0" x2="640" y2="500" />
+  </g>
+
+  <!-- Main App Frame (kept clear of top-left badge and bottom-right year pill) -->
+  <g transform="translate(56, 56)">
+    <rect width="688" height="384" rx="18" fill="#0b1322" stroke="#10B981" stroke-width="1.5" stroke-opacity="0.35" />
+
+    <!-- Top Header -->
+    <rect width="688" height="44" rx="18" fill="#111c30" />
+    <rect y="26" width="688" height="18" fill="#111c30" />
+
+    <text x="344" y="27" fill="#E2E8F0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+      Sahayak &#8226; &#8220;Boliye. Kaam Ho Jayega.&#8221;
+    </text>
+
+    <g transform="translate(544, 11)">
+      <rect width="124" height="22" rx="11" fill="rgba(16,185,129,0.16)" stroke="rgba(16,185,129,0.45)" stroke-width="1" />
+      <text x="62" y="15" fill="#6EE7B7" font-family="system-ui, sans-serif" font-size="10" font-weight="700" text-anchor="middle">HINDI &#8226; ENGLISH</text>
+    </g>
+
+    <!-- Left: Voice Orb + Confirmation State -->
+    <g transform="translate(28, 66)">
+      <rect width="236" height="292" rx="14" fill="#101a2e" stroke="rgba(255,255,255,0.08)" stroke-width="1" />
+      <circle cx="118" cy="108" r="78" fill="url(#micGlow)" />
+      <circle cx="118" cy="108" r="46" fill="#0e1b2d" stroke="url(#sahayakAccent)" stroke-width="2.5" />
+
+      <!-- Mic Icon -->
+      <rect x="110" y="88" width="16" height="26" rx="8" fill="#34D399" />
+      <path d="M 101 108 A 17 17 0 0 0 135 108" fill="none" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" />
+      <line x1="118" y1="125" x2="118" y2="134" stroke="#34D399" stroke-width="2.5" stroke-linecap="round" />
+
+      <text x="118" y="180" fill="#34D399" font-family="monospace" font-size="11" font-weight="700" text-anchor="middle">
+        LISTENING &#8226; TAP OR SPEAK
+      </text>
+      <text x="118" y="202" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="11" text-anchor="middle">
+        &#8220;Station ke liye cab book karo&#8221;
+      </text>
+
+      <!-- Double Safeguard Confirm Bar -->
+      <rect x="18" y="224" width="200" height="50" rx="10" fill="#15233b" stroke="rgba(245,158,11,0.35)" stroke-width="1" />
+      <text x="118" y="244" fill="#FBBF24" font-family="monospace" font-size="10" font-weight="700" text-anchor="middle">
+        DOUBLE SAFEGUARD CHECK
+      </text>
+      <text x="118" y="261" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+        Non-AC Cab (~&#8377;180) &#8226; Say Yes / Haan
+      </text>
+    </g>
+
+    <!-- Right: 6 High-Contrast Accessible Action Tiles -->
+    <g transform="translate(284, 66)">
+      <!-- Row 1 -->
+      <g>
+        <rect width="182" height="86" rx="12" fill="#132038" stroke="rgba(34,211,238,0.3)" stroke-width="1" />
+        <text x="16" y="30" fill="#22D3EE" font-family="monospace" font-size="10" font-weight="700">TASK 01</text>
+        <text x="16" y="52" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Book Cabs</text>
+        <text x="16" y="70" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Fare preview &amp; confirm</text>
+      </g>
+      <g transform="translate(196, 0)">
+        <rect width="182" height="86" rx="12" fill="#132038" stroke="rgba(16,185,129,0.3)" stroke-width="1" />
+        <text x="16" y="30" fill="#34D399" font-family="monospace" font-size="10" font-weight="700">TASK 02</text>
+        <text x="16" y="52" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Pay Bills</text>
+        <text x="16" y="70" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Voice-guided utility pay</text>
+      </g>
+
+      <!-- Row 2 -->
+      <g transform="translate(0, 102)">
+        <rect width="182" height="86" rx="12" fill="#132038" stroke="rgba(99,102,241,0.3)" stroke-width="1" />
+        <text x="16" y="30" fill="#818CF8" font-family="monospace" font-size="10" font-weight="700">TASK 03</text>
+        <text x="16" y="52" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Call Family</text>
+        <text x="16" y="70" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Fuzzy contact matching</text>
+      </g>
+      <g transform="translate(196, 102)">
+        <rect width="182" height="86" rx="12" fill="#132038" stroke="rgba(245,158,11,0.3)" stroke-width="1" />
+        <text x="16" y="30" fill="#FBBF24" font-family="monospace" font-size="10" font-weight="700">TASK 04</text>
+        <text x="16" y="52" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Medicine Alerts</text>
+        <text x="16" y="70" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Daily schedule reminders</text>
+      </g>
+
+      <!-- Row 3 -->
+      <g transform="translate(0, 204)">
+        <rect width="182" height="86" rx="12" fill="#132038" stroke="rgba(168,85,247,0.3)" stroke-width="1" />
+        <text x="16" y="30" fill="#C084FC" font-family="monospace" font-size="10" font-weight="700">TASK 05</text>
+        <text x="16" y="52" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Reorder Meds</text>
+        <text x="16" y="70" fill="#94A3B8" font-family="system-ui, sans-serif" font-size="11">Saved essentials repeat</text>
+      </g>
+      <g transform="translate(196, 204)">
+        <rect width="182" height="86" rx="12" fill="#23121b" stroke="rgba(239,68,68,0.55)" stroke-width="1.2" />
+        <text x="16" y="30" fill="#F87171" font-family="monospace" font-size="10" font-weight="700">TASK 06 &#8226; SOS</text>
+        <text x="16" y="52" fill="#FEF2F2" font-family="system-ui, sans-serif" font-size="15" font-weight="700">Emergency Alert</text>
+        <text x="16" y="70" fill="#FCA5A5" font-family="system-ui, sans-serif" font-size="11">Live location + confirm</text>
+      </g>
+    </g>
+  </g>
+</svg>

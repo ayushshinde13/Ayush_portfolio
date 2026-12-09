@@ -166,21 +166,21 @@ export function Hero() {
             </strong>
             <span className="subtitle-token inline-block text-white font-medium">, a</span>{' '}
             <span className="subtitle-token inline-block font-extrabold text-white">
-              Full Stack Developer &amp; MERN Stack Developer
+              Full Stack Developer (MERN, Next.js, TypeScript)
             </span>
             <span className="subtitle-token inline-block text-white font-medium">.</span>{' '}
             <span className="subtitle-token inline-block text-white font-medium">
-              Specializing in building
+              Building
             </span>{' '}
             <span className="subtitle-token inline-block font-bold text-white">
-              lightning-fast web architectures,
+              production web apps,
             </span>{' '}
             <span className="subtitle-token inline-block font-bold text-white">
-              living motion design,
+              real-time Socket.IO &amp; WebRTC systems,
             </span>{' '}
             <span className="subtitle-token inline-block text-white font-medium">and</span>{' '}
             <span className="subtitle-token inline-block font-bold text-white">
-              high-throughput systems
+              AI voice &amp; LLM integrations
             </span>
             <span className="subtitle-token inline-block text-white font-medium">.</span>
           </p>
@@ -212,7 +212,7 @@ export function Hero() {
                 View Resume
               </Button>
               <a
-                href="/resume.pdf"
+                href={personalInfo.resumeUrl}
                 download="Ayush_Kumar_Shinde_Resume.pdf"
                 title="Download Official Resume (PDF)"
                 aria-label="Download Official Resume (PDF)"

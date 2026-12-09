@@ -1,4 +1,4 @@
-export type ProjectCategory = 'frontend' | 'fullstack';
+export type ProjectCategory = 'fullstack';
 
 export interface ProjectLink {
   live?: string;

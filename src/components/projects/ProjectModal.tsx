@@ -67,8 +67,8 @@ export function ProjectModal({ project, isOpen, onClose }: ProjectModalProps) {
             className="w-full h-full object-cover object-top"
           />
           <div className="absolute bottom-4 left-6">
-            <Badge variant={project.category === 'frontend' ? 'default' : 'pulse'} className="mb-2">
-              <span>{project.categoryLabel || (project.category === 'frontend' ? 'Frontend Craft' : 'MERN Stack Projects')}</span>
+            <Badge variant="pulse" className="mb-2">
+              <span>{project.categoryLabel || 'Full-Stack Projects'}</span>
             </Badge>
             <h3 id="modal-project-title" className="text-2xl sm:text-3xl font-extrabold text-white">
               {project.title}
