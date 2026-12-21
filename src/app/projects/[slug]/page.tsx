@@ -33,6 +33,29 @@ export async function generateStaticParams() {
   }));
 }
 
+const projectSeoOverrides: Record<string, { title: string; description: string }> = {
+  sahayak: {
+    title: "Sahayak — India's Voice Assistant | Case Study",
+    description:
+      'Voice-first Hindi & English web assistant for senior citizens built with Next.js, Express, MongoDB & atomic double-confirm safety flows.',
+  },
+  'taste-pilot': {
+    title: 'Taste Pilot — Full-Stack Food Ordering | Case Study',
+    description:
+      'Full-stack food ordering platform with Next.js, TypeScript, Socket.IO real-time order tracking, Razorpay payments, and JWT + bcrypt auth.',
+  },
+  'room-finder': {
+    title: 'Room Finder — MERN Booking App | Case Study',
+    description:
+      'Multi-user MERN stack room booking platform with role-based JWT authentication, Express.js REST APIs, MongoDB, and responsive Tailwind CSS UI.',
+  },
+  edito: {
+    title: 'Edito — Privacy-First Creative Suite | Case Study',
+    description:
+      'Privacy-first browser creative suite with 57+ audio, video & image tools, 100% client-side WebAudio/WASM/WebGPU processing, and Express + MongoDB.',
+  },
+};
+
 export async function generateMetadata({ params }: ProjectPageProps): Promise<Metadata> {
   const { slug } = await params;
   const project = projects.find((p) => p.slug === slug);
@@ -43,9 +66,11 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
     };
   }
 
+  const seo = projectSeoOverrides[project.slug];
+
   return generatePortfolioMetadata({
-    title: `${project.title} — Case Study`,
-    description: project.description,
+    title: seo?.title || `${project.title} — Case Study`,
+    description: seo?.description || project.description,
     path: `/projects/${project.slug}`,
     image: project.image,
   });
@@ -273,6 +298,34 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
                   <span className="text-[var(--text-muted)]">Author:</span>
                   <span className="text-[var(--text-primary)] font-semibold">{personalInfo.name}</span>
                 </div>
+                {project.links.live && (
+                  <div className="flex items-center justify-between gap-2 pt-2 border-t border-[var(--border-subtle)]">
+                    <span className="text-[var(--text-muted)] shrink-0">Live Link:</span>
+                    <a
+                      href={project.links.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-indigo-400 hover:text-indigo-300 font-semibold truncate transition-colors"
+                    >
+                      <span className="truncate">{new URL(project.links.live).host}</span>
+                      <ExternalLink className="w-3 h-3 shrink-0" />
+                    </a>
+                  </div>
+                )}
+                {project.links.github && (
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="text-[var(--text-muted)] shrink-0">GitHub:</span>
+                    <a
+                      href={project.links.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-slate-300 hover:text-white font-semibold truncate transition-colors"
+                    >
+                      <span className="truncate">Source Code</span>
+                      <GithubIcon className="w-3 h-3 shrink-0" />
+                    </a>
+                  </div>
+                )}
               </div>
             </GlassCard>
           </div>

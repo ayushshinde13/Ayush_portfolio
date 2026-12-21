@@ -1,10 +1,16 @@
 import React from 'react';
+import Link from 'next/link';
 import { Badge } from '@/components/ui/Badge';
 import { GlassCard } from '@/components/ui/GlassCard';
 import { personalInfo } from '@/data/portfolio';
 import { MessageSquareText } from 'lucide-react';
 
-const quickAnswers = [
+interface QuickAnswerItem {
+  question: string;
+  answer: React.ReactNode;
+}
+
+const quickAnswers: QuickAnswerItem[] = [
   {
     question: 'Who is Ayush Kumar Shinde?',
     answer:
@@ -22,12 +28,61 @@ const quickAnswers = [
   },
   {
     question: 'What are Ayush Kumar Shinde’s featured projects?',
-    answer:
-      "His flagship projects include Sahayak (a Hindi & English voice-first accessibility assistant), Edito (a 57+ route privacy-first creative suite running 100% client-side with WebAudio/WASM/WebGPU), Taste Pilot (food ordering with Socket.IO & Razorpay), and Room Finder (multi-user MERN booking app).",
+    answer: (
+      <>
+        His flagship projects include{' '}
+        <Link href="/projects/sahayak" className="text-indigo-400 hover:underline font-semibold">
+          Sahayak
+        </Link>{' '}
+        (a Hindi &amp; English voice-first accessibility assistant),{' '}
+        <Link href="/projects/edito" className="text-indigo-400 hover:underline font-semibold">
+          Edito
+        </Link>{' '}
+        (a 57+ route privacy-first creative suite running 100% client-side with WebAudio/WASM/WebGPU),{' '}
+        <Link href="/projects/taste-pilot" className="text-indigo-400 hover:underline font-semibold">
+          Taste Pilot
+        </Link>{' '}
+        (food ordering with Socket.IO &amp; Razorpay), and{' '}
+        <Link href="/projects/room-finder" className="text-indigo-400 hover:underline font-semibold">
+          Room Finder
+        </Link>{' '}
+        (multi-user MERN booking app).
+      </>
+    ),
   },
   {
     question: 'How can recruiters or teams contact Ayush?',
-    answer: `You can reach Ayush directly via email at ${personalInfo.email}, by phone at ${personalInfo.phone}, or through LinkedIn, GitHub, and his official resume at /resume.`,
+    answer: (
+      <>
+        You can reach Ayush directly via email at{' '}
+        <a href={`mailto:${personalInfo.email}`} className="text-indigo-400 hover:underline font-semibold">
+          {personalInfo.email}
+        </a>
+        , by phone at {personalInfo.phone}, or through{' '}
+        <a
+          href={personalInfo.socials.linkedin}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-indigo-400 hover:underline font-semibold"
+        >
+          LinkedIn
+        </a>
+        ,{' '}
+        <a
+          href={personalInfo.socials.github}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-indigo-400 hover:underline font-semibold"
+        >
+          GitHub
+        </a>
+        , and his official{' '}
+        <Link href="/resume" className="text-indigo-400 hover:underline font-semibold">
+          Resume
+        </Link>
+        .
+      </>
+    ),
   },
 ];
 
