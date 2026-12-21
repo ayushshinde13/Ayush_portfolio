@@ -110,7 +110,7 @@ export default async function Image({ params }: { params: Promise<{ slug: string
           }}
         >
           <div>Case Study &amp; Technical Breakdown</div>
-          <div>ayush-portfolio.dev</div>
+          <div>{new URL(personalInfo.siteUrl).host}</div>
         </div>
       </div>
     ),

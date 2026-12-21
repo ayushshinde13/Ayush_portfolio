@@ -2,15 +2,27 @@ import React from 'react';
 import Link from 'next/link';
 import { ArrowLeft, FileDown, ExternalLink } from 'lucide-react';
 import { personalInfo } from '@/data/portfolio';
+import { generatePortfolioMetadata, buildBreadcrumbJsonLd } from '@/lib/seo';
 
-export const metadata = {
-  title: `Resume | ${personalInfo.name}`,
-  description: `Official resume and credentials of ${personalInfo.name}, ${personalInfo.title}.`,
-};
+export const metadata = generatePortfolioMetadata({
+  title: `Resume | ${personalInfo.name} — Full Stack Developer`,
+  description: `Official resume of ${personalInfo.name}, Full Stack Developer (MERN, Next.js, TypeScript, Socket.IO, WebRTC & AI Voice Agents) based in Raipur, Chhattisgarh, India.`,
+  path: '/resume',
+});
 
 export default function ResumePage() {
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Resume', path: '/resume' },
+  ]);
+
   return (
     <div className="min-h-screen bg-[#08090d] text-white flex flex-col">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+
       {/* Top Header Bar */}
       <header className="sticky top-0 z-50 px-4 sm:px-6 py-3.5 bg-[#0d121f]/90 backdrop-blur-xl border-b border-white/10 flex items-center justify-between">
         <div className="flex items-center gap-3">

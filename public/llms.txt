@@ -1,0 +1,37 @@
+# Ayush Kumar Shinde — Full Stack Developer
+
+> Full Stack Developer (MERN, Next.js, TypeScript) working full-time at Hindustaan Innovations Private Limited, building production web apps, real-time systems (Socket.IO, WebRTC, Mediasoup), admin dashboards, and AI voice agents (Google Gemini, Deepgram, LiveKit, Murf Falcon). Based in Raipur, Chhattisgarh, India.
+
+## Key Facts
+- **Name:** Ayush Kumar Shinde (Er. Ayush Kumar Shinde)
+- **Role:** Full Stack Developer (Full-time) at Hindustaan Innovations Private Limited (Jul 2026 – Present)
+- **Location:** Raipur, Chhattisgarh, India (Open to remote & full-time roles)
+- **Education:** B.Tech in Computer Science & Engineering, SSIPMT Raipur (CSVTU Affiliated, AICTE Approved) — First Division, CGPA 7.3 / 10 (2022 – 2026)
+- **Email:** ayushshinde225@gmail.com
+- **Phone:** +91 74705 25135
+- **Portfolio:** https://ayush-sites.vercel.app
+- **GitHub:** https://github.com/ayushshinde13
+- **LinkedIn:** https://www.linkedin.com/in/ayush-shinde--
+- **Resume (PDF):** https://ayush-sites.vercel.app/resume.pdf
+
+## Core Pages
+- [Portfolio Home](https://ayush-sites.vercel.app): Overview, skills, featured projects, experience, education, achievements, and quick answers.
+- [Official Resume](https://ayush-sites.vercel.app/resume): Interactive PDF viewer and downloadable resume.
+- [Full LLM Context](https://ayush-sites.vercel.app/llms-full.txt): Detailed career history, project architectures, and full skill inventory.
+
+## Featured Projects
+- [Sahayak — India's Voice Assistant](https://ayush-sites.vercel.app/projects/sahayak): Voice-first Hindi & English accessibility web app for senior citizens and persons with disabilities. Live: https://gravity-falls-bice.vercel.app/
+- [Taste Pilot](https://ayush-sites.vercel.app/projects/taste-pilot): Full-stack food ordering platform with Next.js, TypeScript, Socket.IO real-time tracking, Razorpay payments, and JWT/bcrypt auth. Live: https://taste-pilot-blond.vercel.app/
+- [Room Finder Application](https://ayush-sites.vercel.app/projects/room-finder): Multi-user MERN stack room booking platform with role-based JWT authentication. Live: https://room-finder-mern.vercel.app/
+- [Edito — Creative Suite](https://ayush-sites.vercel.app/projects/edito): Privacy-first browser-based creative suite with 57+ routes, 100% client-side WebAudio/WebAssembly/WebGPU processing, and an Express.js + MongoDB backend. Live: https://edit-studio-beta.vercel.app/
+- [Car Rental Web Application](https://ayush-sites.vercel.app/projects/car-rental-webapp): MERN stack car rental platform with JWT auth, wallet ledger, and booking dashboard. Repo: https://github.com/ayushshinde13/car-rental-webapp
+
+## Technical Stack
+- **Languages:** JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3
+- **Frontend & Mobile:** React.js, Next.js (16), React Native, Redux, Tailwind CSS (v4), shadcn/ui, Radix UI, Framer Motion, GSAP, Vite
+- **Backend:** Node.js, Express.js, REST APIs, Socket.IO (WebSockets), JWT Authentication
+- **Databases:** MongoDB, Mongoose, PostgreSQL, SQL
+- **AI & Voice:** Google Gemini, Ollama, LiveKit, Deepgram, Murf Falcon, AI Voice Agents, LLM & AI API Integration
+- **Real-Time & Media:** WebRTC, Mediasoup, Web Audio API, WebAssembly, WebGPU, Canvas API, WebGL
+- **Other & DevOps:** SEO/AEO/AIO/GEO, Admin Panel Development, Razorpay, bcrypt, E2EE, Playwright, Docker, Git, GitHub, Postman, Render, Netlify, Railway, Vercel
+- **CS Fundamentals:** DSA, OOPs, DBMS, Operating Systems

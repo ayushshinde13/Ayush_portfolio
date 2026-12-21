@@ -6,8 +6,11 @@ import { LenisProvider } from '@/providers/lenis-provider';
 import { Preloader } from '@/components/preloader/Preloader';
 import { Navbar } from '@/components/navbar/Navbar';
 import { Footer } from '@/components/footer/Footer';
-import { generatePortfolioMetadata, buildPersonJsonLd } from '@/lib/seo';
-
+import {
+  generatePortfolioMetadata,
+  buildPersonJsonLd,
+  buildWebSiteJsonLd,
+} from '@/lib/seo';
 import { ResumeProvider } from '@/context/ResumeContext';
 
 const geistSans = Geist({
@@ -21,7 +24,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = generatePortfolioMetadata({
-  title: 'Er. Ayush Kumar Shinde portfolio',
+  type: 'profile',
 });
 
 export default function RootLayout({
@@ -30,6 +33,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   const personJsonLd = buildPersonJsonLd();
+  const webSiteJsonLd = buildWebSiteJsonLd();
 
   return (
     <html
@@ -42,10 +46,15 @@ export default function RootLayout({
         <link rel="icon" href="/icon.svg" type="image/svg+xml" sizes="any" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
         <link rel="apple-touch-icon" href="/favicon.svg" />
-        {/* Inject JSON-LD Person structured data */}
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context Summary" />
+        {/* Structured Data (JSON-LD only): Person, WebSite */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }}
         />
       </head>
       <body className="min-h-screen bg-[var(--bg-primary)] text-[var(--text-primary)] relative selection:bg-indigo-600 selection:text-white">

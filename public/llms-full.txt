@@ -1,0 +1,103 @@
+# Ayush Kumar Shinde — Full Portfolio & Career Context (llms-full.txt)
+
+Last Updated: 2026-12-21
+Canonical URL: https://ayush-sites.vercel.app
+
+## Summary
+Ayush Kumar Shinde is a Full Stack Developer (MERN, Next.js, TypeScript) working full-time on production web applications, real-time systems (Socket.IO, WebRTC, Mediasoup), and admin dashboards at Hindustaan Innovations Private Limited in Raipur, Chhattisgarh, India. He has hands-on experience with AI integration (LLM APIs, AI voice agents using Google Gemini, Deepgram, LiveKit, and Murf Falcon) and building SEO/AEO/AIO/GEO-optimized responsive applications deployed on Render, Netlify, Railway, and Vercel.
+
+## Contact & Profiles
+- Name: Ayush Kumar Shinde
+- Location: Raipur, Chhattisgarh, India
+- Timezone: Asia/Kolkata (GMT+5:30)
+- Email: ayushshinde225@gmail.com
+- Phone: +91 74705 25135
+- Website: https://ayush-sites.vercel.app
+- Resume Viewer: https://ayush-sites.vercel.app/resume
+- Resume PDF: https://ayush-sites.vercel.app/resume.pdf
+- GitHub: https://github.com/ayushshinde13
+- LinkedIn: https://www.linkedin.com/in/ayush-shinde--
+
+## Work Experience
+
+### Full Stack Developer (Full-time) — Hindustaan Innovations Private Limited
+- Period: Jul 2026 – Present
+- Location: Raipur, Chhattisgarh, India
+- Tech Stack: Next.js, React.js, TypeScript, Tailwind CSS, Socket.IO, React Native, Node.js, Express.js, REST APIs, Redux, MongoDB, SQL, PostgreSQL, WebRTC, Mediasoup, shadcn/ui, Playwright
+- Key Contributions:
+  - Built Hindustaan Chat, a real-time chat application (Next.js 16, React 19, Tailwind CSS v4, shadcn/ui, Node.js, Socket.IO, WebRTC, Mediasoup) with JWT and QR-code authentication, E2EE, and Playwright tests.
+  - Developed the Bhukkadh (food) and Ghumakkadh (travel) app portfolios and landing pages, plus a food delivery landing page and rider app portfolio.
+  - Developed a React Native web app for Onstay Partner and a full-stack Onstay project with a complete admin panel; also built a Project OS admin panel with shadcn components.
+  - Implemented SEO, AEO, AIO, and GEO (meta tags, JSON-LD, OpenGraph, structured content, performance tuning) across company websites.
+  - Maintained frontend and backend features and integrated REST APIs; built a Project OS platform to monitor work and track project progress.
+- Live Company Products:
+  - Bhukkadh: https://bhukkadh.hindustaan.in/
+  - Ghumakkadh: https://ghumakkadh.hindustaan.in/
+  - Hindustaan Chat: https://chat.hindustaan.tech/signin
+  - Miracal: https://miracal.hindustaan.tech/
+  - Miracal Business: https://miracalbussiness.hindustaan.tech/
+
+## Projects
+
+### 1. Sahayak — India's Voice Assistant (2026)
+- URL: https://ayush-sites.vercel.app/projects/sahayak
+- Live: https://gravity-falls-bice.vercel.app/
+- Stack: Next.js, React, TypeScript, Node.js, Express.js, MongoDB, Mongoose, Zod, Helmet, Tailwind CSS, Framer Motion
+- Description: Voice-first Hindi & English accessibility web app for senior citizens and persons with disabilities across India. Supports 6 core flows (cab booking, bill payments, family calls, medicine reminders, medicine reordering, and emergency SOS) with atomic server-enforced double-safeguard confirmation ("Yes" / "Haan"), TTL pending actions, ActionLog auditing, and client-side NLU fallback.
+
+### 2. Taste Pilot — Full-Stack Food Ordering Platform (2025)
+- URL: https://ayush-sites.vercel.app/projects/taste-pilot
+- Live: https://taste-pilot-blond.vercel.app/
+- GitHub: https://github.com/ayushshinde13/taste-pilot
+- Stack: Next.js, TypeScript, React, Node.js, Express.js, MongoDB, Socket.IO, Razorpay, JWT, bcrypt
+- Description: Food ordering platform featuring cart management, Razorpay payment integration, real-time order tracking via Socket.IO, and JWT/bcrypt protected API routes.
+
+### 3. Room Finder Application — MERN Stack (2025)
+- URL: https://ayush-sites.vercel.app/projects/room-finder
+- Live: https://room-finder-mern.vercel.app/
+- GitHub: https://github.com/ayushshinde13/room-finder-mern
+- Stack: React.js, Node.js, Express.js, MongoDB, JWT, REST APIs, Tailwind CSS
+- Description: Multi-user MERN application with role-based booking management for users and property owners, JWT authentication, and Express.js + MongoDB REST APIs.
+
+### 4. Edito — Privacy-First Browser-Based Creative Suite (2026)
+- URL: https://ayush-sites.vercel.app/projects/edito
+- Live: https://edit-studio-beta.vercel.app/
+- GitHub: https://github.com/ayushshinde13/edit_studio
+- Stack: Next.js 16, React 19, TypeScript, Tailwind CSS, Web Audio API, WebAssembly, WebGPU, Canvas/WebGL, Express.js, MongoDB, lamejs, fflate, idb, IndexedDB, JWT
+- Description: Creative suite with 57+ routes for audio, video, and image tools including AI stem separation, vocal remover, watermark removal, and background removal. Uses 100% client-side processing so media never leaves the device, paired with an Express.js backend featuring JWT auth guards, rate limiting, automated API tests, and in-memory ZIP export with fflate.
+
+### 5. Car Rental Web Application — MERN Stack (2025)
+- URL: https://ayush-sites.vercel.app/projects/car-rental-webapp
+- GitHub: https://github.com/ayushshinde13/car-rental-webapp
+- Stack: React.js, Node.js, Express.js, MongoDB, JWT, bcrypt, REST APIs
+- Description: MERN car rental platform with secure JWT login, vehicle browsing, booking with date-overlap validation, atomic wallet ledger management, and user dashboard.
+
+## Technical Skills
+- Languages: JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3
+- Frontend & Mobile: React.js, Next.js, React Native, Redux, Tailwind CSS, shadcn/ui, Radix UI, Framer Motion, GSAP, Vite
+- Backend: Node.js, Express.js, REST APIs, Socket.IO (WebSockets), JWT Authentication
+- Databases: MongoDB, Mongoose, PostgreSQL, SQL
+- AI & Voice: Google Gemini, Ollama, LiveKit, Deepgram, Murf Falcon, AI Voice Agents, LLM & AI API Integration
+- Real-Time & Media: WebRTC, Mediasoup, Web Audio API, WebAssembly, WebGPU, Canvas API, WebGL
+- Other: SEO, AEO, AIO, GEO, Admin Panel Development, Razorpay, bcrypt, E2EE, Git, GitHub, Postman
+- CS Fundamentals: DSA, OOPs, DBMS, Operating Systems
+
+## Education
+- B.Tech — Computer Science & Engineering | CGPA: 7.3 / 10 | 2022 – 2026
+  - SSIPMT, Raipur (CSVTU Affiliated, AICTE Approved) — First Division
+- Higher Secondary (Class XII): 2020 – 2021
+  - Bharat Mata Higher Secondary School, Tatibandh, Raipur
+- High School (Class X): 2018 – 2019
+  - Bharat Mata Higher Secondary School, Tatibandh, Raipur
+
+## Certifications & Achievements
+- Participated in the 10-day Bharat Voice Agent program (Voice for Bharat Challenge 2026) organized by Murf AI.
+- 3rd Prize, Arduino project competition.
+- 1st Prize, Group Song, CSVTU Annual Youth Festival.
+- Earned the NSS (National Service Scheme) 'B' Certificate.
+
+## Common Questions (AEO Reference)
+- Who is Ayush Kumar Shinde? Ayush Kumar Shinde is a Full Stack Developer based in Raipur, Chhattisgarh, India, specializing in MERN, Next.js, TypeScript, real-time systems (Socket.IO, WebRTC), and AI voice agents.
+- Where does Ayush Kumar Shinde work? He works full-time as a Full Stack Developer at Hindustaan Innovations Private Limited (since July 2026).
+- What are Ayush Kumar Shinde's top projects? Sahayak (India's Voice Assistant), Edito (57+ route privacy-first creative suite), Taste Pilot (real-time food ordering with Razorpay & Socket.IO), and Room Finder (multi-user MERN booking app).
+- How can I contact or hire Ayush Kumar Shinde? Email ayushshinde225@gmail.com, call +91 74705 25135, or connect on LinkedIn (linkedin.com/in/ayush-shinde--) and GitHub (github.com/ayushshinde13).

@@ -6,7 +6,11 @@ import { projects, personalInfo } from '@/data/portfolio';
 import { Badge } from '@/components/ui/Badge';
 import { Button } from '@/components/ui/Button';
 import { GlassCard } from '@/components/ui/GlassCard';
-import { buildCreativeWorkJsonLd, generatePortfolioMetadata } from '@/lib/seo';
+import {
+  buildCreativeWorkJsonLd,
+  buildBreadcrumbJsonLd,
+  generatePortfolioMetadata,
+} from '@/lib/seo';
 import { GithubIcon } from '@/components/ui/Icons';
 import {
   ArrowLeft,
@@ -59,26 +63,46 @@ export default async function ProjectDetailPage({ params }: ProjectPageProps) {
   const nextProject = projects[(projectIndex + 1) % projects.length];
   const prevProject = projects[(projectIndex - 1 + projects.length) % projects.length];
   const jsonLd = buildCreativeWorkJsonLd(project);
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Projects', path: '/#projects' },
+    { name: project.title, path: `/projects/${project.slug}` },
+  ]);
 
   return (
     <main className="min-h-screen bg-[var(--bg-primary)] text-[var(--text-primary)] pt-24 pb-20 px-4 sm:px-6 lg:px-8">
-      {/* Inject Structured Data for Search Engines */}
+      {/* Inject Structured Data for Search & AI Engines */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
 
       <div className="max-w-5xl mx-auto">
-        {/* Back Link */}
-        <div className="mb-8">
+        {/* Accessible Breadcrumb Navigation */}
+        <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs sm:text-sm">
+          <Link
+            href="/"
+            className="text-[var(--text-muted)] hover:text-indigo-400 transition-colors"
+          >
+            Home
+          </Link>
+          <span aria-hidden="true" className="text-[var(--text-muted)]">/</span>
           <Link
             href="/#projects"
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[var(--text-secondary)] hover:text-indigo-400 transition-colors group"
+            className="inline-flex items-center gap-1.5 font-semibold text-[var(--text-secondary)] hover:text-indigo-400 transition-colors group"
           >
-            <ArrowLeft className="w-4 h-4 group-hover:-translate-x-1 transition-transform" />
-            <span>Back to All Projects</span>
+            <ArrowLeft className="w-3.5 h-3.5 group-hover:-translate-x-0.5 transition-transform" />
+            <span>Projects</span>
           </Link>
-        </div>
+          <span aria-hidden="true" className="text-[var(--text-muted)]">/</span>
+          <span className="text-[var(--text-primary)] font-medium truncate max-w-[260px] sm:max-w-md">
+            {project.title}
+          </span>
+        </nav>
 
         {/* Project Hero Header */}
         <div className="space-y-4 mb-10">
