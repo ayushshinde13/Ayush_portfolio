@@ -23,7 +23,7 @@ export const personalInfo = {
   phone: '+91 74705 25135',
   availableForHire: true,
   availabilityText: 'Full Stack Developer • MERN, Next.js & AI',
-  resumeUrl: '/resume.pdf?v=20261209',
+  resumeUrl: '/resume.pdf?v=20261221',
   siteUrl: 'https://ayush-sites.vercel.app',
   socials: {
     github: 'https://github.com/ayushshinde13',

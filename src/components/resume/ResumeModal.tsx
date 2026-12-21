@@ -241,24 +241,6 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                   <span>Projects</span>
                 </div>
                 <div className="grid grid-cols-1 gap-4">
-                  {/* Sadie */}
-                  <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2">
-                    <div className="flex flex-wrap items-center justify-between gap-2">
-                      <h4 className="font-bold text-white text-sm sm:text-base">
-                        Sadie – AI Voice Agent | Voice for Bharat Challenge 2026 (Murf AI)
-                      </h4>
-                      <span className="text-xs font-mono text-cyan-300 bg-cyan-500/10 px-2.5 py-0.5 rounded-md border border-cyan-500/20">
-                        Railway + Docker
-                      </span>
-                    </div>
-                    <p className="text-xs font-mono text-indigo-300">
-                      Stack: Next.js, TypeScript, Python, LiveKit Agents, Google Gemini, Deepgram Nova-3, Murf Falcon, Docker, Railway
-                    </p>
-                    <ul className="text-xs sm:text-sm text-slate-300 space-y-1.5 list-disc list-inside">
-                      <li>Built a multilingual AI voice agent (Deepgram STT, Gemini LLM with tool calling, Murf Falcon TTS) with a Next.js dashboard, deployed on Railway.</li>
-                    </ul>
-                  </div>
-
                   {/* Taste Pilot */}
                   <div className="p-4 sm:p-5 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2">
                     <div className="flex flex-wrap items-center justify-between gap-2">
@@ -374,8 +356,8 @@ export function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/10 space-y-2.5 text-xs sm:text-sm">
                   <p><strong className="text-white">Languages:</strong> <span className="text-slate-300">JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3</span></p>
                   <p><strong className="text-white">Frontend:</strong> <span className="text-slate-300">React.js, Next.js, React Native, Redux, Tailwind CSS, shadcn/ui, Radix UI, Framer Motion, GSAP, Vite</span></p>
-                  <p><strong className="text-white">Backend:</strong> <span className="text-slate-300">Node.js, Express.js, Flask, REST APIs, Socket.IO (WebSockets), JWT Authentication</span></p>
-                  <p><strong className="text-white">Databases:</strong> <span className="text-slate-300">MongoDB, Mongoose, PostgreSQL, MySQL, SQLite, SQL</span></p>
+                  <p><strong className="text-white">Backend:</strong> <span className="text-slate-300">Node.js, Express.js, REST APIs, Socket.IO (WebSockets), JWT Authentication</span></p>
+                  <p><strong className="text-white">Databases:</strong> <span className="text-slate-300">MongoDB, Mongoose, PostgreSQL, SQL</span></p>
                   <p><strong className="text-white">AI &amp; Voice:</strong> <span className="text-slate-300">Google Gemini, Ollama, LiveKit, Deepgram, Murf Falcon, AI Voice Agents, LLM &amp; AI API Integration</span></p>
                   <p><strong className="text-white">Real-Time &amp; Media:</strong> <span className="text-slate-300">WebRTC, Mediasoup, Web Audio API, WebAssembly, WebGPU, Canvas API, WebGL</span></p>
                   <p><strong className="text-white">Other:</strong> <span className="text-slate-300">SEO, Admin Panel Development, Razorpay, bcrypt, E2EE, Git, GitHub, Postman</span></p>
