@@ -323,50 +323,6 @@ export const projects: Project[] = [
       'Running AI stem separation, vocal removal, and batch media exports smoothly in the browser while securing backend APIs with rate limiting and automated tests.',
     solution:
       'Combined client-side WebAssembly/Web Audio pipelines and IndexedDB persistence (idb) with an Express.js backend featuring JWT guards, rate limiting, fflate ZIP export, and automated API tests.'
-  },
-  {
-    id: 'car-rental-webapp',
-    slug: 'car-rental-webapp',
-    title: 'Car Rental Web Application | MERN Stack',
-    tagline: 'MERN stack car rental platform with secure JWT authentication, wallet ledger, and booking dashboard',
-    category: 'fullstack',
-    categoryLabel: 'Full-Stack Projects',
-    year: 2025,
-    summary: 'A MERN stack car rental platform with booking, wallet balance management, and user dashboard features.',
-    highlights: [
-      'JWT-secured login, password encryption via bcrypt, and protected client/server routes',
-      'Wallet balance management system, transaction logging, and real-time booking history',
-      'RESTful APIs built, validated, and documented with Express.js, Node.js, and MongoDB'
-    ],
-    architectureHighlights: [
-      'Fleet inventory filtering by fuel type, transmission, and seating capacity',
-      'Atomic wallet balance deductions upon vehicle reservation with date-overlap validation',
-      'User dashboard displaying active rentals, completed trips, and transaction logs'
-    ],
-    impact: 'End-to-end MERN showcase demonstrating fleet reservation workflows and transactional wallet tracking.',
-    stack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'REST APIs'],
-    techStack: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'JWT', 'bcrypt', 'REST APIs'],
-    tags: ['React.js', 'MERN Stack', 'Node.js', 'Express.js', 'MongoDB', 'JWT'],
-    featured: false,
-    image: '/images/projects/car-rental.png',
-    accentColor: '#0284C7',
-    githubUrl: 'https://github.com/ayushshinde13/car-rental-webapp',
-    links: {
-      github: 'https://github.com/ayushshinde13/car-rental-webapp'
-    },
-    metrics: [
-      { label: 'Stack', value: 'MERN' },
-      { label: 'Security', value: 'JWT + bcrypt' },
-      { label: 'Features', value: 'Wallet & Booking' }
-    ],
-    description:
-      'A MERN stack car rental platform with secure JWT authentication, car browsing, booking, wallet management, and a user dashboard.',
-    overview:
-      'Engineered as a complete fleet reservation portal covering vehicle search, date-conflict prevention, wallet billing, and booking management.',
-    challenge:
-      'Preventing double-booking of rental vehicles across overlapping date ranges while keeping wallet ledger balances consistent.',
-    solution:
-      'Designed MongoDB compound indexes and date-overlap query validations in Express middleware before committing booking records.'
   }
 ];
 

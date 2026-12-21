@@ -24,7 +24,6 @@
 - [Taste Pilot](https://ayush-sites.vercel.app/projects/taste-pilot): Full-stack food ordering platform with Next.js, TypeScript, Socket.IO real-time tracking, Razorpay payments, and JWT/bcrypt auth. Live: https://taste-pilot-blond.vercel.app/
 - [Room Finder Application](https://ayush-sites.vercel.app/projects/room-finder): Multi-user MERN stack room booking platform with role-based JWT authentication. Live: https://room-finder-mern.vercel.app/
 - [Edito — Creative Suite](https://ayush-sites.vercel.app/projects/edito): Privacy-first browser-based creative suite with 57+ routes, 100% client-side WebAudio/WebAssembly/WebGPU processing, and an Express.js + MongoDB backend. Live: https://edit-studio-beta.vercel.app/
-- [Car Rental Web Application](https://ayush-sites.vercel.app/projects/car-rental-webapp): MERN stack car rental platform with JWT auth, wallet ledger, and booking dashboard. Repo: https://github.com/ayushshinde13/car-rental-webapp
 
 ## Technical Stack
 - **Languages:** JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3

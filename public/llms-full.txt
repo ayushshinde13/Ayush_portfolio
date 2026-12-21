@@ -66,12 +66,6 @@ Ayush Kumar Shinde is a Full Stack Developer (MERN, Next.js, TypeScript) working
 - Stack: Next.js 16, React 19, TypeScript, Tailwind CSS, Web Audio API, WebAssembly, WebGPU, Canvas/WebGL, Express.js, MongoDB, lamejs, fflate, idb, IndexedDB, JWT
 - Description: Creative suite with 57+ routes for audio, video, and image tools including AI stem separation, vocal remover, watermark removal, and background removal. Uses 100% client-side processing so media never leaves the device, paired with an Express.js backend featuring JWT auth guards, rate limiting, automated API tests, and in-memory ZIP export with fflate.
 
-### 5. Car Rental Web Application — MERN Stack (2025)
-- URL: https://ayush-sites.vercel.app/projects/car-rental-webapp
-- GitHub: https://github.com/ayushshinde13/car-rental-webapp
-- Stack: React.js, Node.js, Express.js, MongoDB, JWT, bcrypt, REST APIs
-- Description: MERN car rental platform with secure JWT login, vehicle browsing, booking with date-overlap validation, atomic wallet ledger management, and user dashboard.
-
 ## Technical Skills
 - Languages: JavaScript (ES6+), TypeScript, Python, SQL, HTML5, CSS3
 - Frontend & Mobile: React.js, Next.js, React Native, Redux, Tailwind CSS, shadcn/ui, Radix UI, Framer Motion, GSAP, Vite
